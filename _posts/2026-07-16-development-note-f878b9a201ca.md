@@ -1,8 +1,8 @@
 ---
 title: "2026-07-16_tutorial_storage_enemy_visual_script_summary"
 date: 2026-07-16 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","게임 기획"]
+tags: ["Notion 이전","게임 기획","침몽도시: 루시드 다이버"]
 excerpt: "1. 문서 목적 이 문서는 2026-07-16에 수정한 핵심 스크립트를 읽기 위한 정리 문서다. 단순 변경 목록이 아니라, 각 스크립트가 왜 바뀌었고 현재 어떤 책임을 갖는지 중심으로 정리한다. 2. 튜토리얼 UI / 데이터 구조 2.1 TutorialGuideData.cs 이전 문제 "
 description: "1. 문서 목적 이 문서는 2026-07-16에 수정한 핵심 스크립트를 읽기 위한 정리 문서다. 단순 변경 목록이 아니라, 각 스크립트가 왜 바뀌었고 현재 어떤 책임을 갖는지 중심으로 정리한다. 2. 튜토리얼 UI / 데이터 구조 2.1 TutorialGuideData.cs 이전 문제 "
 published: true

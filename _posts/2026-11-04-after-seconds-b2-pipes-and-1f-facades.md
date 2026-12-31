@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B2 배관 연결과 1층 외장 교체"
+title: "261104_일일개발일지_After Seconds B2 배관 연결과 1층 외장 교체"
 date: 2026-11-04 00:30:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 환경제작, 레벨디자인, 프리팹, 배관, 모델검수]
+tags: ["Unity","Blender","환경제작","레벨디자인","프리팹","배관","모델검수","After Seconds"]
 description: "B2의 끊긴 배관을 설비 표면까지 연결하고, 1층 셔터와 외장 코너를 재제작·교체함. 기존 동선·충돌 보존과 실제 플레이 검수 범위를 구분한 기록."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
 title: "2026-06-29_inventory_sortie_chest_compare"
 date: 2026-06-29 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "로비 출격 준비부터 인게임 퀵슬롯·상자·바닥 아이템까지 이어지는 흐름을 복구한 코드 변경을 비교해 보관했다."
 description: "로비 출격 준비부터 인게임 퀵슬롯·상자·바닥 아이템까지 이어지는 흐름을 복구한 코드 변경을 비교해 보관했다."
 published: true

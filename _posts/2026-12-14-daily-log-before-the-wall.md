@@ -1,7 +1,7 @@
 ---
-title: "벽에 닿기 한 프레임 전"
+title: "261214_ 데일리로그_벽에 닿기 한 프레임 전"
 date: 2026-12-14 19:17:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 슬라임, 플레이테스트, 게임개발]
 ---
 

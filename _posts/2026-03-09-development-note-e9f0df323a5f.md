@@ -1,8 +1,8 @@
 ---
 title: "ZombieSurvivor|게임 기획서 - 기본 템플릿"
 date: 2026-03-09 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","ZombieSurvivor","Unity"]
+tags: ["Notion 이전","Unity","ZombieSurvivor"]
 excerpt: "웨이브형 좀비 탑다운 슈터 ZombieSurvivor의 플레이 흐름과 아이템·성장·구현 범위를 정리했다."
 description: "웨이브형 좀비 탑다운 슈터 ZombieSurvivor의 플레이 흐름과 아이템·성장·구현 범위를 정리했다."
 published: true

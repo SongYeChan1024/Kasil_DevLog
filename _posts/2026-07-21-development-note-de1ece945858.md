@@ -1,8 +1,8 @@
 ---
 title: "2026-07-21_InventoryItemPlacementPolicy_script_compare"
 date: 2026-07-21 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","학습 기록"]
+tags: ["Notion 이전","학습 기록","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: 2a81ecc 파일: Assets/02_Scripts/Define/InventoryItemPlacementPolicy.cs cs /// /// 인벤토리 아이템을 배치할 수 있는 장착 대상 종류입니다. /// UI 표시와 실제 데이터 처리에서 같은 값을 사"
 description: "1. 이전 스크립트 전체 기준: 2a81ecc 파일: Assets/02_Scripts/Define/InventoryItemPlacementPolicy.cs cs /// /// 인벤토리 아이템을 배치할 수 있는 장착 대상 종류입니다. /// UI 표시와 실제 데이터 처리에서 같은 값을 사"
 published: true

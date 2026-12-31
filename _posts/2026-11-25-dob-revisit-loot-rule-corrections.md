@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 재방문·입소문·전리품 규칙 정정과 코드 대조"
+title: "261125_일일개발일지_Project DOB 재방문·입소문·전리품 규칙 정정과 코드 대조"
 date: 2026-11-25 17:25:00 +0900
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, 기획, 호감, 입소문, 전리품, 문서 검수, 팀 프로젝트]

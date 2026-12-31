@@ -1,8 +1,8 @@
 ---
 title: "시나리오 리뉴얼 Ep-0 오프닝씬"
 date: 2026-04-07 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "기억의 파편 공간에서 시작하는 오프닝의 독백·목소리·시스템 문구와 화면 연출 초안이다."
 description: "기억의 파편 공간에서 시작하는 오프닝의 독백·목소리·시스템 문구와 화면 연출 초안이다."
 published: true

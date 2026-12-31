@@ -1,8 +1,8 @@
 ---
 title: "2026-07-22_PlayerStatus_script_compare"
 date: 2026-07-22 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: dd3a3c0 파일: Assets/02_Scripts/System/Player/PlayerStatus.cs cs ﻿ /// /// 플레이어의 상태를 관리하는 스크립트 /// 26.06.16_강다영 플레이어의 기본적인 스텟의 변화가 서로 다른 씬에서 일어날"
 description: "1. 이전 스크립트 전체 기준: dd3a3c0 파일: Assets/02_Scripts/System/Player/PlayerStatus.cs cs ﻿ /// /// 플레이어의 상태를 관리하는 스크립트 /// 26.06.16_강다영 플레이어의 기본적인 스텟의 변화가 서로 다른 씬에서 일어날"
 published: true

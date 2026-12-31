@@ -1,8 +1,8 @@
 ---
 title: "[에이전트 사용] 흩어진 CLAUDE.md · AGENTS.md를 한 구조로 묶기"
 date: 2026-10-30 21:00:00 +0900
-categories: ["에이전트 사용"]
-tags: ["Claude Code", "Codex", "CLAUDE.md", "AGENTS.md", "환경 설정"]
+categories: ["에이전트 사용","AI·에이전트","개발 도구"]
+tags: ["Claude Code","Codex","CLAUDE.md","AGENTS.md","환경 설정","AI·에이전트","개발 도구","Claude"]
 ---
 
 프로젝트가 늘면서 코딩 에이전트에게 주는 지침 파일도 저장소마다 하나씩 생겼다. Claude Code는 `CLAUDE.md`, Codex는 `AGENTS.md`를 읽는데, 둘을 번갈아 쓰다 보니 같은 규칙이 여기저기 조금씩 다르게 복사되어 있었다. 오늘 이 파일들을 한 구조로 정리하면서 두 도구가 지침을 **어디서, 어떤 순서로** 읽는지 공부한 내용을 남겨 둔다.

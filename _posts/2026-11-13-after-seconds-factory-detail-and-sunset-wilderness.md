@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 폐공장 구조 보수와 석양 아래 황야"
+title: "261113_일일개발일지_After Seconds 폐공장 구조 보수와 석양 아래 황야"
 date: 2026-11-13 15:56:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 환경제작, 모델링, 재질, 승강기, Terrain, Skybox, LOD]
+tags: ["Unity","Blender","환경제작","모델링","재질","승강기","Terrain","Skybox","LOD","After Seconds"]
 description: "1층 폐공장의 지붕·창·벽과 승강기·계단을 보수함. 석양 아래 황야를 구성하고 마지막으로 주요 프랍 5종·11배치의 곡면, 기계 연결과 마모를 다듬음."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
 title: "mos.A.I.c 에피소드 별 시나리오"
 date: 2026-03-20 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "기억을 잃은 플레이어가 빛·색·소리의 조각을 되찾는 에피소드별 이야기와 연출 방향을 정리했다."
 description: "기억을 잃은 플레이어가 빛·색·소리의 조각을 되찾는 에피소드별 이야기와 연출 방향을 정리했다."
 published: true

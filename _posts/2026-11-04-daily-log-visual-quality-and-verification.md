@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 텍스처를 바꾸는 것만으로는 부족했음"
+title: "261104_ 데일리로그_텍스처를 바꾸는 것만으로는 부족했음"
 date: 2026-11-04 18:41:00 +0900
-categories: [데일리로그]
-tags: [CSharp, Unity, Blender, AfterSeconds, 환경제작, 학습기록, 검수]
+categories: ["데일리로그","After Seconds"]
+tags: ["CSharp","Unity","Blender","After Seconds","환경제작","학습기록","검수"]
 description: "수업과 환경 제작을 이어 보며 자료형, 텍스처와 형상, 수치 검사와 실제 화면을 구분해 본 하루 기록."
 toc: true
 ---

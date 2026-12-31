@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 색을 얻고 옮기는 여섯 구간"
+title: "261218_일일개발일지_PaintFlow 색을 얻고 옮기는 여섯 구간"
 date: 2026-12-18 17:40:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 레벨디자인, 프로토타입]

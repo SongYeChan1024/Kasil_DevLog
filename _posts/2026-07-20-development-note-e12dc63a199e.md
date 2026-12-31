@@ -1,8 +1,8 @@
 ---
 title: "2026-07-20_TutorialHighlightController_script_compare"
 date: 2026-07-20 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 신규 파일로 이전 스크립트가 없습니다. 생성 커밋: 9d7af9e 파일: Assets/02_Scripts/System/Tutorial/TutorialHighlightController.cs 2. 변경 설명 튜토리얼 가이드가 지정한 UI 또는 월드 대상의 화면 b"
 description: "1. 이전 스크립트 전체 신규 파일로 이전 스크립트가 없습니다. 생성 커밋: 9d7af9e 파일: Assets/02_Scripts/System/Tutorial/TutorialHighlightController.cs 2. 변경 설명 튜토리얼 가이드가 지정한 UI 또는 월드 대상의 화면 b"
 published: true

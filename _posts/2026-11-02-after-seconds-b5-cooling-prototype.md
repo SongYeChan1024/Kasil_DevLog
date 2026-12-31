@@ -1,5 +1,5 @@
 ---
-title: "[After Seconds] 일일개발일지 — 격리실에서 냉각조까지 첫 구간을 배치함"
+title: "261102_일일개발일지_After Seconds 격리실에서 냉각조까지 첫 구간을 배치함"
 date: "2026-11-02"
 categories: [개발일지, After Seconds]
 tags: [After Seconds, Unity, 레벨 디자인, 프로토타입]

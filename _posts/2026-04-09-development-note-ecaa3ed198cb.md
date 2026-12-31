@@ -1,8 +1,8 @@
 ---
 title: "에피소드 3 키워드 별 위치, 선정 이유"
 date: 2026-04-09 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "Melody·Rhythm·Harmony를 에피소드 3의 공간과 퍼즐에 배치한 이유 및 상징을 정리했다."
 description: "Melody·Rhythm·Harmony를 에피소드 3의 공간과 퍼즐에 배치한 이유 및 상징을 정리했다."
 published: true

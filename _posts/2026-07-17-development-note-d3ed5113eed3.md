@@ -1,8 +1,8 @@
 ---
 title: "코드 변경 사항 기록//0717"
 date: 2026-07-17 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "2026-07-17\\_tutorial\\_combat\\_practice\\_script\\_compare 1. 한 줄 결론 2026-07-17에는 송예찬이 직접 작성한 세 개의 커밋을 통해 튜토리얼 전투 실습 진행 차단, UI 입력 누수 방지, 바닥 꺼짐 원인 보정, 튜토리얼 UI 인스펙터 "
 description: "2026-07-17\\_tutorial\\_combat\\_practice\\_script\\_compare 1. 한 줄 결론 2026-07-17에는 송예찬이 직접 작성한 세 개의 커밋을 통해 튜토리얼 전투 실습 진행 차단, UI 입력 누수 방지, 바닥 꺼짐 원인 보정, 튜토리얼 UI 인스펙터 "
 published: true

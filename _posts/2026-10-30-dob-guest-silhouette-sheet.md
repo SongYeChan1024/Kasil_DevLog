@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 키가 비슷해도 손님을 알아볼 종족 시트"
+title: "261030_일일개발일지_Project DOB 키가 비슷해도 손님을 알아볼 종족 시트"
 date: "2026-10-30"
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, 캐릭터, 그래픽 레퍼런스]

@@ -1,8 +1,8 @@
 ---
-title: "2026-05-07 개발 메모"
+title: "260507_ 학습노트_XR 텔레포트·등반·잡기·Haptic"
 date: 2026-05-07 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","학습 기록","Elice","Unity XR","Unity"]
+tags: ["Notion 이전","학습 기록","Unity XR","Climb Interactable","Teleportation","Grab","Haptic","Gaze","Elice","Unity"]
 excerpt: "Climb Interactable을 활용한 사다리 등반과 Haptic·Gaze 기반 VR 상호작용을 정리했다."
 description: "Climb Interactable을 활용한 사다리 등반과 Haptic·Gaze 기반 VR 상호작용을 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 폴더 경로와 완료 기준, B5층을 만들며"
+title: "261102_ 데일리로그_폴더 경로와 완료 기준, B5층을 만들며"
 date: 2026-11-02 17:50:00 +0900
-categories: [데일리로그]
-tags: [기획, 팀프로젝트, 층계참식당, Git, Notion, 작업관리, AfterSeconds, Unity, 레벨디자인]
+categories: ["데일리로그","After Seconds","Project DOB"]
+tags: ["기획","팀프로젝트","Project DOB","Git","Notion","작업관리","After Seconds","Unity","레벨디자인"]
 ---
 
 오늘은 오전에 NCAI 수업에서 블렌더 머티리얼을 배웠고([수업 메모]({{ '/posts/261102_ncai/' | relative_url }})), 오후에는 작업 환경과 팀 프로젝트 「다녀왔어: 층계참 식당」의 기획 할 일을 정리했다. 저녁에는 개인 프로젝트 「After Seconds」의 첫 층을 구성했다. 폴더 경로를 확인하는 일과 **끝났다고 판단할 기준을 정하는 일**이 하루 동안 여러 번 이어졌다.

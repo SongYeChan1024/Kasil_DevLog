@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 마우스로 턱을 짚는 슬라임과 모서리 접촉"
+title: "261211_일일개발일지_PaintFlow 마우스로 턱을 짚는 슬라임과 모서리 접촉"
 date: 2026-12-11 18:01:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 등반, 메시변형]

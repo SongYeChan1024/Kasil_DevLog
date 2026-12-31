@@ -1,8 +1,8 @@
 ---
 title: "코드변경사항 기록//0706"
 date: 2026-07-06 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","학습 기록"]
+tags: ["Notion 이전","학습 기록","침몽도시: 루시드 다이버"]
 excerpt: "2026-07-06\\_enemy\\_patrol\\_return\\_scene\\_fix\\_script\\_compare 1. 문서 개요 이 문서는 2026년 7월 6일 기준 진행한 패트롤 테스트 씬 연동 , 적 감지/체력 UI 오류 수정 , 조사-복귀 로직 개선 , 이탈 지점 기준 복귀 구조화"
 description: "2026-07-06\\_enemy\\_patrol\\_return\\_scene\\_fix\\_script\\_compare 1. 문서 개요 이 문서는 2026년 7월 6일 기준 진행한 패트롤 테스트 씬 연동 , 적 감지/체력 UI 오류 수정 , 조사-복귀 로직 개선 , 이탈 지점 기준 복귀 구조화"
 published: true

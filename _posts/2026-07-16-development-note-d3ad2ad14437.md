@@ -1,8 +1,8 @@
 ---
 title: "코드 변경 사항 기록//0716"
 date: 2026-07-16 12:00:00 +0900
-categories: ["개발 메모", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","CSharp","C#"]
+tags: ["Notion 이전","CSharp","침몽도시: 루시드 다이버","C#"]
 excerpt: "2026-07-16\\_tutorial\\_storage\\_enemy\\_visual\\_script\\_summary 1. 한 줄 결론 튜토리얼 대화 UI를 무전/대사/툴팁 구조로 확장하고, 창고 슬롯 UI의 레어리티·퀵슬롯·아티팩트 교환 정합성을 보강했으며, 에너미 AI의 디코이 우선순위와 "
 description: "2026-07-16\\_tutorial\\_storage\\_enemy\\_visual\\_script\\_summary 1. 한 줄 결론 튜토리얼 대화 UI를 무전/대사/툴팁 구조로 확장하고, 창고 슬롯 UI의 레어리티·퀵슬롯·아티팩트 교환 정합성을 보강했으며, 에너미 AI의 디코이 우선순위와 "
 published: true

@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 기획 문서에 담당과 구현 순서를 맞춰 둠"
+title: "261031_일일개발일지_Project DOB 기획 문서에 담당과 구현 순서를 맞춰 둠"
 date: "2026-10-31"
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, 협업, 의사코드]

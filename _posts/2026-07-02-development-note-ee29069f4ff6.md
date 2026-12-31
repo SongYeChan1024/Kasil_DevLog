@@ -1,8 +1,8 @@
 ---
 title: "코드 변경사항 기록//0702"
 date: 2026-07-02 12:00:00 +0900
-categories: ["개발 메모", "웹 개발"]
-tags: ["Notion 이전", "웹 개발"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","웹 개발"]
+tags: ["Notion 이전","웹 개발","침몽도시: 루시드 다이버"]
 excerpt: "2026-07-02\\_enemy\\_noise\\_system\\_script\\_compare 2026-07- 02\\_enemy\\_noise\\_investigation\\_and\\_aggro 1. 작업 개요 오늘 작업은 적 AI에 청각 기반 조사 흐름을 추가하고, 기존 시야 기반 추적 구조와 "
 description: "2026-07-02\\_enemy\\_noise\\_system\\_script\\_compare 2026-07- 02\\_enemy\\_noise\\_investigation\\_and\\_aggro 1. 작업 개요 오늘 작업은 적 AI에 청각 기반 조사 흐름을 추가하고, 기존 시야 기반 추적 구조와 "
 published: true

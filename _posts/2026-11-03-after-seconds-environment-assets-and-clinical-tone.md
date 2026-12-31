@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 환경 에셋 반입과 벽 표면·조명 정리"
+title: "261103_일일개발일지_After Seconds 환경 에셋 반입과 벽 표면·조명 정리"
 date: 2026-11-03 17:50:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, URP, Blender, VARCO, 환경제작, 리토폴로지, UV, 머티리얼, 조명]
+tags: ["Unity","URP","Blender","VARCO","환경제작","리토폴로지","UV","머티리얼","조명","After Seconds"]
 description: "층별 환경·프랍을 반입하고 손상된 메시와 일반 벽의 표면을 정리한 기록. 폴더를 단순화하고 B5를 흰색·회색·청백색 조명으로 조정함."
 toc: true
 ---

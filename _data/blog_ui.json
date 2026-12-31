@@ -64,8 +64,7 @@
       },
       {
         "categories": [
-          "After Seconds",
-          "개인 프로젝트"
+          "After Seconds"
         ],
         "all": false,
         "show_top": true,
@@ -113,8 +112,7 @@
       },
       {
         "categories": [
-          "개인 프로젝트",
-          "After Seconds"
+          "개인 프로젝트"
         ],
         "all": false,
         "show_top": true,
@@ -136,12 +134,7 @@
       },
       {
         "categories": [
-          "개발일지",
-          "개발 메모",
-          "데일리로그",
-          "수업 노트",
-          "회의 기록",
-          "학습 기록"
+          "데일리로그"
         ],
         "all": false,
         "show_top": true,
@@ -159,7 +152,7 @@
         "show_side": true,
         "id": "notion-class-notes",
         "title": "수업 노트",
-        "parent": "daily-log"
+        "parent": "learning"
       },
       {
         "categories": [
@@ -170,7 +163,7 @@
         "show_side": true,
         "id": "notion-development-notes",
         "title": "개발 메모",
-        "parent": "daily-log"
+        "parent": "development-materials"
       },
       {
         "categories": [
@@ -181,7 +174,7 @@
         "show_side": true,
         "id": "notion-references",
         "title": "참고 자료",
-        "parent": "daily-log"
+        "parent": "learning"
       },
       {
         "categories": [
@@ -192,26 +185,10 @@
         "show_side": true,
         "id": "notion-meeting-notes",
         "title": "회의 기록",
-        "parent": "daily-log"
+        "parent": "development-materials"
       },
       {
         "categories": [
-          "수업 노트",
-          "수업메모",
-          "C#",
-          "AI",
-          "Daily Log",
-          "개발 메모",
-          "개발일지",
-          "개인 프로젝트",
-          "게임 기획",
-          "데이터",
-          "데일리로그",
-          "Blender",
-          "에이전트 사용",
-          "프로젝트 전체",
-          "학습 기록",
-          "회의 기록",
           "NCAI"
         ],
         "all": false,
@@ -219,7 +196,642 @@
         "show_side": true,
         "id": "tab-153c8cce-a793-45e3-8524-c3d80cee9907",
         "title": "NCAI",
-        "parent": "daily-log"
+        "parent": "learning"
+      },
+      {
+        "categories": [
+          "PaintFlow"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "paintflow",
+        "title": "PaintFlow",
+        "parent": "tab-0c68975d-c092-4862-90d3-95b2f5d229cc"
+      },
+      {
+        "categories": [
+          "ERGOSQUARE: ARCHITECT"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "ergosquare",
+        "title": "ERGOSQUARE: ARCHITECT",
+        "parent": "tab-0c68975d-c092-4862-90d3-95b2f5d229cc"
+      },
+      {
+        "categories": [
+          "Pet Bloom Garden"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "pet-bloom-garden",
+        "title": "Pet Bloom Garden",
+        "parent": "tab-0c68975d-c092-4862-90d3-95b2f5d229cc"
+      },
+      {
+        "categories": [
+          "Project DOB"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "project-dob",
+        "title": "Project DOB",
+        "parent": "team"
+      },
+      {
+        "categories": [
+          "침몽도시: 루시드 다이버"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "lucid-diver",
+        "title": "침몽도시: 루시드 다이버",
+        "parent": "team"
+      },
+      {
+        "categories": [
+          "mos.A.I.c"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "mosaic",
+        "title": "mos.A.I.c",
+        "parent": "team"
+      },
+      {
+        "categories": [
+          "DarkDock"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "darkdock",
+        "title": "DarkDock",
+        "parent": "team"
+      },
+      {
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "practice-projects",
+        "title": "실습 프로젝트",
+        "parent": "tab-d995487f-eb53-4941-8802-db849ccc667e"
+      },
+      {
+        "categories": [
+          "Unity Runner"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "unity-runner",
+        "title": "Unity Runner",
+        "parent": "practice-projects"
+      },
+      {
+        "categories": [
+          "ZombieSurvivor"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "zombie-survivor",
+        "title": "ZombieSurvivor",
+        "parent": "practice-projects"
+      },
+      {
+        "categories": [
+          "포트폴리오"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "id": "portfolio",
+        "title": "포트폴리오",
+        "parent": "tab-d995487f-eb53-4941-8802-db849ccc667e"
+      },
+      {
+        "id": "daily-dev-log",
+        "title": "일일개발일지",
+        "categories": [
+          "개발일지"
+        ],
+        "all": false,
+        "show_top": true,
+        "show_side": true,
+        "parent": ""
+      },
+      {
+        "id": "development-materials",
+        "title": "개발 자료",
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": ""
+      },
+      {
+        "id": "learning",
+        "title": "학습 기록",
+        "categories": [
+          "학습 기록"
+        ],
+        "all": false,
+        "show_top": true,
+        "show_side": true,
+        "parent": ""
+      },
+      {
+        "id": "elice-study",
+        "title": "엘리스",
+        "categories": [
+          "Elice"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "learning"
+      },
+      {
+        "id": "study-csharp",
+        "title": "C#",
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "learning"
+      },
+      {
+        "id": "study-unity",
+        "title": "Unity",
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "learning"
+      },
+      {
+        "id": "study-blender",
+        "title": "Blender",
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "learning"
+      },
+      {
+        "id": "study-design",
+        "title": "게임 기획·제작",
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "learning"
+      },
+      {
+        "id": "study-tools",
+        "title": "개발 도구·기타",
+        "categories": [],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "learning"
+      },
+      {
+        "id": "study-csharp-01",
+        "title": "기초 문법",
+        "categories": [
+          "C# 기초"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-csharp"
+      },
+      {
+        "id": "study-csharp-02",
+        "title": "객체지향",
+        "categories": [
+          "C# 객체지향"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-csharp"
+      },
+      {
+        "id": "study-csharp-03",
+        "title": "자료구조",
+        "categories": [
+          "C# 자료구조"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-csharp"
+      },
+      {
+        "id": "study-csharp-04",
+        "title": "알고리즘 실습",
+        "categories": [
+          "C# 알고리즘 실습"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-csharp"
+      },
+      {
+        "id": "study-unity-01",
+        "title": "기초",
+        "categories": [
+          "Unity 기초"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-02",
+        "title": "벡터·회전·좌표계",
+        "categories": [
+          "Unity 수학"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-03",
+        "title": "입력·이동",
+        "categories": [
+          "Unity 입력·이동"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-04",
+        "title": "물리·충돌",
+        "categories": [
+          "Unity 물리·충돌"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-05",
+        "title": "게임플레이",
+        "categories": [
+          "Unity 게임플레이"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-06",
+        "title": "적 AI",
+        "categories": [
+          "Unity AI"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-07",
+        "title": "애니메이션",
+        "categories": [
+          "Unity 애니메이션"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-08",
+        "title": "그래픽스·셰이더·조명",
+        "categories": [
+          "Unity 그래픽스"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-09",
+        "title": "카메라",
+        "categories": [
+          "Unity 카메라"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-10",
+        "title": "UI",
+        "categories": [
+          "Unity UI"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-11",
+        "title": "저장·씬 전환",
+        "categories": [
+          "Unity 저장·씬"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-12",
+        "title": "네트워크",
+        "categories": [
+          "Unity 네트워크"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-13",
+        "title": "데이터·서버",
+        "categories": [
+          "Unity 데이터·서버"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-14",
+        "title": "XR",
+        "categories": [
+          "Unity XR"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-unity-15",
+        "title": "최적화",
+        "categories": [
+          "Unity 최적화"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-unity"
+      },
+      {
+        "id": "study-blender-01",
+        "title": "기초",
+        "categories": [
+          "Blender 기초"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-blender"
+      },
+      {
+        "id": "study-blender-02",
+        "title": "모델링",
+        "categories": [
+          "Blender 모델링"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-blender"
+      },
+      {
+        "id": "study-blender-03",
+        "title": "재질·조명",
+        "categories": [
+          "Blender 재질·조명"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-blender"
+      },
+      {
+        "id": "study-design-01",
+        "title": "기획 방법론",
+        "categories": [
+          "게임 기획 방법론"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-design"
+      },
+      {
+        "id": "study-design-02",
+        "title": "역기획",
+        "categories": [
+          "게임 역기획"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-design"
+      },
+      {
+        "id": "study-design-03",
+        "title": "기획 실험",
+        "categories": [
+          "기획 실험"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-design"
+      },
+      {
+        "id": "study-design-04",
+        "title": "3D 제작",
+        "categories": [
+          "3D 제작"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-design"
+      },
+      {
+        "id": "study-design-05",
+        "title": "프로젝트 관리",
+        "categories": [
+          "프로젝트 관리"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-design"
+      },
+      {
+        "id": "study-design-06",
+        "title": "메타버스",
+        "categories": [
+          "메타버스"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-design"
+      },
+      {
+        "id": "study-tools-01",
+        "title": "AI·에이전트",
+        "categories": [
+          "AI·에이전트"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-tools"
+      },
+      {
+        "id": "study-tools-02",
+        "title": "개발 도구",
+        "categories": [
+          "개발 도구"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-tools"
+      },
+      {
+        "id": "study-tools-03",
+        "title": "취업·포트폴리오",
+        "categories": [
+          "취업·포트폴리오"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-tools"
+      },
+      {
+        "id": "study-tools-04",
+        "title": "학습 참고",
+        "categories": [
+          "학습 참고"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-tools"
+      },
+      {
+        "id": "study-tools-05",
+        "title": "원문 확인 필요",
+        "categories": [
+          "원문 확인 필요"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-tools"
+      },
+      {
+        "id": "study-tools-06",
+        "title": "문서 템플릿",
+        "categories": [
+          "문서 템플릿"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "study-tools"
+      },
+      {
+        "id": "game-insight",
+        "title": "인사이트",
+        "categories": [
+          "인사이트"
+        ],
+        "all": false,
+        "show_top": true,
+        "show_side": true,
+        "parent": ""
+      },
+      {
+        "id": "thunderbolt",
+        "title": "ThunderBolt",
+        "categories": [
+          "ThunderBolt"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "practice-projects"
+      },
+      {
+        "id": "snow-dodge",
+        "title": "눈 피하기 2D 실습",
+        "categories": [
+          "눈 피하기 2D 실습"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "practice-projects"
+      },
+      {
+        "id": "vr-test",
+        "title": "VR_Test",
+        "categories": [
+          "VR_Test"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "practice-projects"
+      },
+      {
+        "id": "design-experiments",
+        "title": "기획 실험",
+        "categories": [
+          "기획 실험"
+        ],
+        "all": false,
+        "show_top": false,
+        "show_side": true,
+        "parent": "tab-d995487f-eb53-4941-8802-db849ccc667e"
       }
     ]
   }

@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 장면 BGM 6곡과 1초 안의 식당 소리"
+title: "261130_일일개발일지_Project DOB 장면 BGM 6곡과 1초 안의 식당 소리"
 date: 2026-11-30 17:13:00 +0900
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, Unity, 게임 사운드, VARCO Sound]

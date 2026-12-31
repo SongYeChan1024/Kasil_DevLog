@@ -1,8 +1,8 @@
 ---
 title: "FGT 대본 및 FGT 요약"
 date: 2026-04-17 12:00:00 +0900
-categories: ["개발 메모", "AI"]
-tags: ["Notion 이전", "AI"]
+categories: ["개발 메모","mos.A.I.c","AI"]
+tags: ["Notion 이전","AI","mos.A.I.c"]
 excerpt: "FGT를 위한 게임 프로젝트 발표와 질의응답, 구현 및 AI 활용에 대한 피드백을 정리했다."
 description: "FGT를 위한 게임 프로젝트 발표와 질의응답, 구현 및 AI 활용에 대한 피드백을 정리했다."
 published: true

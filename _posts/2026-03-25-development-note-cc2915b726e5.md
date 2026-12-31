@@ -1,8 +1,8 @@
 ---
 title: "대화/나레이션 툴 기획서"
 date: 2026-03-25 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "NPC 대화 툴에 사용할 데이터 테이블의 버전 관리와 항목 구성을 정리한 초안이다."
 description: "NPC 대화 툴에 사용할 데이터 테이블의 버전 관리와 항목 구성을 정리한 초안이다."
 published: true

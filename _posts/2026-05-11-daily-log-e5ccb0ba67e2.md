@@ -1,8 +1,8 @@
 ---
-title: "데일리로그260511"
+title: "260511_ 데일리로그_XR Grab·양손 잡기·Activate·UI"
 date: 2026-05-11 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "Unity"]
+categories: ["데일리로그","학습 기록","Elice","Unity XR","Unity UI","Unity"]
+tags: ["Notion 이전","Unity","Unity XR","Unity UI","Attach Transform","Dynamic Attach","Grab","Activate","Elice"]
 excerpt: "XR Grab Interactable의 잡기 위치와 양손 잡기를 실습하고, 발사 입력·XR UI·AR Foundation의 기초를 살펴봤다."
 description: "XR Grab Interactable의 잡기 위치와 양손 잡기를 실습하고, 발사 입력·XR UI·AR Foundation의 기초를 살펴봤다."
 published: true

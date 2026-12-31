@@ -1,8 +1,8 @@
 ---
 title: "회의록2"
 date: 2026-06-23 12:00:00 +0900
-categories: ["회의 기록", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["회의 기록","CSharp","프로젝트 관리","C#"]
+tags: ["Notion 이전","CSharp","프로젝트 관리","회의","업무 분배","C#"]
 excerpt: "개발 총괄의 업무 분배 범위를 논의하고, 세부 개발 계획 문서에 담아야 할 내용을 정리했다."
 description: "개발 총괄의 업무 분배 범위를 논의하고, 세부 개발 계획 문서에 담아야 할 내용을 정리했다."
 published: true

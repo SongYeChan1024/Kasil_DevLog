@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 가까이 보는 디테일과 앉기 상태의 기준"
+title: "261109_ 데일리로그_가까이 보는 디테일과 앉기 상태의 기준"
 date: 2026-11-09 17:30:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, 레벨디자인, CharacterController, Animator, BlendTree]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","레벨디자인","CharacterController","Animator","BlendTree"]
 description: "1인칭 설비 디테일을 보수하고, 실제로 앉은 상태와 애니메이션을 연결하면서 정리한 기록."
 toc: true
 ---

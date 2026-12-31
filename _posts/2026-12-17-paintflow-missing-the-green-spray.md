@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 초록 물보라를 놓치면 어디서 다시 시작할까?"
+title: "261217_일일개발일지_PaintFlow 초록 물보라를 놓치면 어디서 다시 시작할까?"
 date: 2026-12-17 03:34:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 아케이드, 레벨디자인, 재도전]

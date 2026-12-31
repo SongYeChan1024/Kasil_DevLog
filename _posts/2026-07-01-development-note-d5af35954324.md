@@ -1,8 +1,8 @@
 ---
 title: "P0.5_꿈식자_에너미_연동_명세서_v1.0.0"
 date: 2026-07-01 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","게임 기획"]
+tags: ["Notion 이전","게임 기획","침몽도시: 루시드 다이버"]
 excerpt: "P0.5 꿈식자 에너미 연동 명세서 (v1.0.1) \\ !IMPORTANT\\ 이 문서는 AI(Antigravity)가 작성한 초안입니다. 기획자/PM의 검토 및 승인 후 이 배너를 제거하면 ’확정 사양’으로 인정됩니다. --- 0. 기획 의도 (Design Intent) 목적 : 꿈식자"
 description: "P0.5 꿈식자 에너미 연동 명세서 (v1.0.1) \\ !IMPORTANT\\ 이 문서는 AI(Antigravity)가 작성한 초안입니다. 기획자/PM의 검토 및 승인 후 이 배너를 제거하면 ’확정 사양’으로 인정됩니다. --- 0. 기획 의도 (Design Intent) 목적 : 꿈식자"
 published: true

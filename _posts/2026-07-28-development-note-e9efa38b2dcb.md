@@ -1,8 +1,8 @@
 ---
 title: "프로젝트 루시드 다이버 전체 회고"
 date: 2026-07-28 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "일정 관리와 꿈식자 AI 개발을 병행한 과정을 돌아보며, 담당 범위와 협업 성과, 문서화 및 검증의 개선점을 정리했다."
 description: "일정 관리와 꿈식자 AI 개발을 병행한 과정을 돌아보며, 담당 범위와 협업 성과, 문서화 및 검증의 개선점을 정리했다."
 published: true

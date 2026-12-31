@@ -1,8 +1,8 @@
 ---
 title: "DEBUG-PM-007"
 date: 2026-07-22 12:00:00 +0900
-categories: ["참고 자료", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["참고 자료","침몽도시: 루시드 다이버","학습 기록"]
+tags: ["Notion 이전","학습 기록","침몽도시: 루시드 다이버"]
 excerpt: "플레이어의 공격 Raycast가 통과하면 안 되는 벽과 소품에 Wall 레이어를 추가해 문제를 해결했다."
 description: "플레이어의 공격 Raycast가 통과하면 안 되는 벽과 소품에 Wall 레이어를 추가해 문제를 해결했다."
 published: true

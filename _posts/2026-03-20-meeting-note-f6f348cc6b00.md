@@ -1,8 +1,8 @@
 ---
 title: "오후 전체 스크럼 후 회의 기록 정리"
 date: 2026-03-20 12:00:00 +0900
-categories: ["회의 기록", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["회의 기록","mos.A.I.c","CSharp","C#"]
+tags: ["Notion 이전","CSharp","mos.A.I.c","C#"]
 excerpt: "매니저 시스템과 퍼즐 제작, NPC 대화 중심의 시나리오 보강 및 난이도 조정을 논의했다."
 description: "매니저 시스템과 퍼즐 제작, NPC 대화 중심의 시나리오 보강 및 난이도 조정을 논의했다."
 published: true

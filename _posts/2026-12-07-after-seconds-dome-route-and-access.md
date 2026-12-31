@@ -1,5 +1,5 @@
 ---
-title: "[After Seconds] 일일개발일지 — 돔과 폐공장을 잇는 출입 권한을 구간별로 확인함"
+title: "261207_일일개발일지_After Seconds 돔과 폐공장을 잇는 출입 권한을 구간별로 확인함"
 date: "2026-12-07"
 categories: [개발일지, After Seconds]
 tags: [After Seconds, Unity, 레벨 디자인, 플레이 검증]

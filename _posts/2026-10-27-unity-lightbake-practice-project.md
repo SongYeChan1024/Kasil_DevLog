@@ -1,8 +1,8 @@
 ---
-title: "[Unity] URP 라이트 베이크 실습 프로젝트 보관"
+title: "261027_일일개발일지_Unity 실습 URP 라이트 베이크 실습 프로젝트 보관"
 date: 2026-10-27 12:04:00 +0900
-categories: [개발일지, Unity 실습]
-tags: [Unity, URP, Lightmap, 라이트베이크, 실습프로젝트]
+categories: ["개발일지","Unity 실습","학습 기록","Unity 그래픽스","Unity"]
+tags: ["Unity","URP","Lightmap","라이트베이크","실습프로젝트","Unity 그래픽스","Unity 실습","Light Baking"]
 ---
 
 라이트 베이크와 후처리 실습에 사용한 프로젝트 전체를 나중에 다시 열어볼 수 있도록 보관했다. 에셋만 약 949MB이고 영상 하나가 약 299MB라, 블로그 파일 이력에 직접 추가하는 대신 **같은 GitHub 저장소의 Release에 프로젝트 ZIP을 첨부**했다. 블로그에서 프로젝트를 내려받아 Unity Hub로 열 수 있다.

@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 돔으로 돌아오는 경비와 화면 밖 발각 표시"
+title: "261120_일일개발일지_After Seconds 돔으로 돌아오는 경비와 화면 밖 발각 표시"
 date: 2026-11-20 17:41:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, AfterSeconds, 경비AI, 순찰, 위치교환, HUD]
+tags: ["Unity","After Seconds","경비AI","순찰","위치교환","HUD"]
 description: "지하 63개 돔의 두 경비가 복도를 끝까지 돌고 역할을 바꾸도록 함. B5 배식 장면과 교환 위치를 보수하고 화면 밖 의심·발각 표시를 플레이로 확인함."
 toc: true
 ---

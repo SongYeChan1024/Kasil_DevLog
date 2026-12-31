@@ -1,7 +1,7 @@
 ---
-title: "맵 이름보다 몸이 먼저였음"
+title: "261217_ 데일리로그_맵 이름보다 몸이 먼저였음"
 date: 2026-12-17 19:00:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 레벨디자인, 슬라임]
 ---
 

@@ -1,8 +1,8 @@
 ---
-title: "게임 기획서 피드백 및 진로 상담 수업"
+title: "260604_ 학습노트_기획서 피드백·Pixyz 에셋 반입·진로"
 date: 2026-06-04 12:00:00 +0900
-categories: ["개발 메모", "Blender"]
-tags: ["Notion 이전", "Blender"]
+categories: ["개발 메모","Blender","학습 기록","Elice","게임 기획 방법론","3D 제작","취업·포트폴리오"]
+tags: ["Notion 이전","Blender","게임 기획 방법론","3D 제작","취업·포트폴리오","Pixyz","FBX","진로","Elice"]
 excerpt: "게임 기획서 피드백과 진로 상담을 진행하고, Unity 에셋 반입 도구 등 수업에서 소개한 내용을 정리했다."
 description: "게임 기획서 피드백과 진로 상담을 진행하고, Unity 에셋 반입 도구 등 수업에서 소개한 내용을 정리했다."
 published: true

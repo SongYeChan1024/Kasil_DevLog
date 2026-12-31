@@ -1,8 +1,8 @@
 ---
 title: "2026-03-05 수업 참고 자료"
 date: 2026-03-05 12:00:00 +0900
-categories: ["수업 노트", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["수업 노트","학습 기록","Elice","원문 확인 필요"]
+tags: ["Notion 이전","학습 기록","원문 확인 필요","참고 자료","Elice"]
 excerpt: "수업 참고 자료"
 description: "수업 참고 자료"
 published: true

@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 첫 영업 연습에서 다음 날 주방까지 수첩을 이어 봄"
+title: "261202_일일개발일지_Project DOB 첫 영업 연습에서 다음 날 주방까지 수첩을 이어 봄"
 date: "2026-12-02"
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, Unity, 수첩, 저장]

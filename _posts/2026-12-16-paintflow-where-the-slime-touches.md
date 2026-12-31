@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 초록색을 칠해 두고 가면 문이 열릴까?"
+title: "261216_일일개발일지_PaintFlow 초록색을 칠해 두고 가면 문이 열릴까?"
 date: 2026-12-16 22:32:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 퍼즐, 슬라임, 레벨디자인]

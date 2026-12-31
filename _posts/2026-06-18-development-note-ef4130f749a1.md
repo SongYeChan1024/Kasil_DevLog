@@ -1,8 +1,8 @@
 ---
 title: "일정관리 초안"
 date: 2026-06-18 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "전체·주별·일별 일정표의 목적과 관리 항목을 구분한 일정 관리 초안이다. 팀의 검토와 승인 전 상태를 유지했다."
 description: "전체·주별·일별 일정표의 목적과 관리 항목을 구분한 일정 관리 초안이다. 팀의 검토와 승인 전 상태를 유지했다."
 published: true

@@ -1,8 +1,8 @@
 ---
 title: "2026-06-29 회의 기록"
 date: 2026-06-29 12:00:00 +0900
-categories: ["회의 기록", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["회의 기록","침몽도시: 루시드 다이버","CSharp","C#"]
+tags: ["Notion 이전","CSharp","침몽도시: 루시드 다이버","C#"]
 excerpt: "병합 과정의 구현물 소실 문제를 점검하고, 긴급 복구와 정기 병합 및 작업 할당 규칙을 재정비했다."
 description: "병합 과정의 구현물 소실 문제를 점검하고, 긴급 복구와 정기 병합 및 작업 할당 규칙을 재정비했다."
 published: true

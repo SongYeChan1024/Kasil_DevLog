@@ -1,7 +1,7 @@
 ---
-title: "아까 어디까지 뛰었더라"
+title: "261221_ 데일리로그_아까 어디까지 뛰었더라"
 date: 2026-12-21 23:00:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 워터파크, 레벨디자인, 튜토리얼]
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "팀 모으미-프로젝트 moz.A.I.c - 오후 부스팅 회의"
 date: 2026-03-16 12:00:00 +0900
-categories: ["회의 기록", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["회의 기록","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "모으미 팀의 에피소드별 에셋 조사와 퍼즐·스토리 구성을 논의한 부스팅 회의 기록이다."
 description: "모으미 팀의 에피소드별 에셋 조사와 퍼즐·스토리 구성을 논의한 부스팅 회의 기록이다."
 published: true

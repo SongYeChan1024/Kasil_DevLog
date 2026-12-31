@@ -1,8 +1,8 @@
 ---
 title: "2026-06-30_enemy_vision_occlusion_compare"
 date: 2026-06-30 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "적 AI의 시야각·벽 차폐 판정과 디버그 기즈모를 복원한 이전 버전 및 변경 코드를 비교해 보관했다."
 description: "적 AI의 시야각·벽 차폐 판정과 디버그 기즈모를 복원한 이전 버전 및 변경 코드를 비교해 보관했다."
 published: true

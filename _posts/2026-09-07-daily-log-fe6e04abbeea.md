@@ -1,8 +1,8 @@
 ---
-title: "데일리 로그 — ERGOSQUARE 튜토리얼 1구간 맵과 진행 흐름 구축"
+title: "260907_ 데일리로그_ERGOSQUARE 튜토리얼 1구간 맵과 진행 흐름 구축"
 date: 2026-09-07 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "Unity"]
+categories: ["데일리로그","ERGOSQUARE: ARCHITECT"]
+tags: ["Notion 이전","Unity","ERGOSQUARE: ARCHITECT"]
 excerpt: "개별 기능을 시험하던 프로토타입을 이동, 빗자루 획득, 청사진 설정과 첫 전투가 이어지는 실제 튜토리얼 1구간으로 옮겼다."
 description: "개별 기능을 시험하던 프로토타입을 이동, 빗자루 획득, 청사진 설정과 첫 전투가 이어지는 실제 튜토리얼 1구간으로 옮겼다."
 published: true

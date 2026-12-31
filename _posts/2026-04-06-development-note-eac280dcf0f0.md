@@ -1,8 +1,8 @@
 ---
 title: "mos.A.I.c 사운드 시스템 구현도 및 가이드"
 date: 2026-04-06 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "SoundManager를 중심으로 씬·플레이어·UI·오브젝트 사운드를 등록하고 사용하는 방법을 정리한 가이드다."
 description: "SoundManager를 중심으로 씬·플레이어·UI·오브젝트 사운드를 등록하고 사용하는 방법을 정리한 가이드다."
 published: true

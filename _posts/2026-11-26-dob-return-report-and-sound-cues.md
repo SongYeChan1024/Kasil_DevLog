@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 귀환 보고의 네 표정과 영업 중 들리는 소리"
+title: "261126_일일개발일지_Project DOB 귀환 보고의 네 표정과 영업 중 들리는 소리"
 date: 2026-11-26 17:00:00 +0900
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, 귀환 보고, 사운드, 플레이 테스트]

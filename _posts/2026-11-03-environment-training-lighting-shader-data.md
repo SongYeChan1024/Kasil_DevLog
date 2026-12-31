@@ -1,8 +1,8 @@
 ---
-title: "261103_NCAI_Environment_Training_조명과_셰이더_데이터"
+title: "261103_ 학습노트_Environment Training 조명·셰이더 데이터"
 date: 2026-11-03 11:49:00 +0900
-categories: [데이터, Unity]
-tags: [Unity, URP, 조명, ShaderGraph, Volume, 환경제작, 재사용]
+categories: ["데이터","Unity","학습 기록","NCAI","Unity 그래픽스"]
+tags: ["Unity","URP","조명","ShaderGraph","Volume","환경제작","재사용","Unity 그래픽스","Light","Shader","NCAI"]
 pin: false
 toc: true
 ---

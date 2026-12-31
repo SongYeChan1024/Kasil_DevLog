@@ -1,8 +1,8 @@
 ---
-title: "2026-05-14 개발 메모"
+title: "260514_ 학습노트_Photon PUN2·Fusion·Quantum 비교"
 date: 2026-05-14 12:00:00 +0900
-categories: ["개발 메모", "Unreal"]
-tags: ["Notion 이전", "Unreal"]
+categories: ["개발 메모","Unreal","학습 기록","Elice","Unity 네트워크","메타버스","Unity"]
+tags: ["Notion 이전","Unreal","Unity 네트워크","메타버스","Photon","PUN2","Fusion","Quantum","Elice","Unity"]
 excerpt: "Photon의 멀티플레이 솔루션을 비교하고, Unity 네트워크 개발과 메타버스 활용 사례를 정리했다."
 description: "Photon의 멀티플레이 솔루션을 비교하고, Unity 네트워크 개발과 메타버스 활용 사례를 정리했다."
 published: true

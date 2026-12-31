@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B4 전체 제작과 실험 운용 설비 배치"
+title: "261108_일일개발일지_After Seconds B4 전체 제작과 실험 운용 설비 배치"
 date: 2026-11-08 23:11:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 환경제작, 레벨디자인, 모델링, PBR, 조명, 모델검수]
+tags: ["Unity","Blender","환경제작","레벨디자인","모델링","PBR","조명","모델검수","After Seconds"]
 description: "B5 천장·복도 조명 보강, B4 전체 확장과 실험 설비 배치, 접근 경로 검수와 영문 하이라키 정리 기록."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
 title: "Ep.3사용 에셋 모음"
 date: 2026-03-17 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","mos.A.I.c","Unity"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "음악 공간을 구성할 환경·악기 에셋과 직접 제작한 오선지 길, 퍼즐 오브젝트 후보를 모았다."
 description: "음악 공간을 구성할 환경·악기 에셋과 직접 제작한 오선지 길, 퍼즐 오브젝트 후보를 모았다."
 published: true

@@ -1,8 +1,8 @@
 ---
 title: "2026-06-24 회의 기록"
 date: 2026-06-24 12:00:00 +0900
-categories: ["회의 기록", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["회의 기록","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "외부 인사 방문 시 구체적인 피드백을 받을 수 있도록 팀별 질문과 확인 항목을 준비하기로 논의했다."
 description: "외부 인사 방문 시 구체적인 피드백을 받을 수 있도록 팀별 질문과 확인 항목을 준비하기로 논의했다."
 published: true

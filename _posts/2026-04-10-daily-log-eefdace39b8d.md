@@ -1,8 +1,8 @@
 ---
-title: "일일 회고록 2026-04-10"
+title: "260410_ 데일리로그_로비 인트로 자막과 NPC 대사"
 date: 2026-04-10 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "Unity"]
+categories: ["데일리로그","mos.A.I.c"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "로비 인트로 컷씬의 자막을 기존 캔버스에 연결하고 독백과 NPC 상호작용 대사를 분리했다."
 description: "로비 인트로 컷씬의 자막을 기존 캔버스에 연결하고 독백과 NPC 상호작용 대사를 분리했다."
 published: true

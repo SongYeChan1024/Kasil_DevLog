@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 걸어 다닐 수 있는 방과 사람이 생활하는 방"
+title: "261111_ 데일리로그_걸어 다닐 수 있는 방과 사람이 생활하는 방"
 date: 2026-11-11 17:41:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 레벨디자인, 공간설계]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","레벨디자인","공간설계"]
 description: "B1 전체 구역을 다시 보면서 통행 검사와 공간 완성도가 다르다는 점, 가구보다 실내 구획을 먼저 잡아야 한다는 점을 정리함."
 toc: true
 ---

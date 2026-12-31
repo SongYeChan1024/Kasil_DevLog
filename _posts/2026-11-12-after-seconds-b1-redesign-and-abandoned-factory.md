@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B1 실내 재설계와 지상 폐공장 제작"
+title: "261112_일일개발일지_After Seconds B1 실내 재설계와 지상 폐공장 제작"
 date: 2026-11-12 17:40:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 레벨디자인, 환경제작, Terrain, Shader, 텍스처, LOD]
+tags: ["Unity","Blender","레벨디자인","환경제작","Terrain","Shader","텍스처","LOD","After Seconds"]
 description: "B1 업무·생활 구획과 책상 소품을 보수하고, 지상 1층을 위장용 폐공장으로 다시 구성함. 외부 지형과 반복되는 벽 무늬 수정까지 기록함."
 toc: true
 ---

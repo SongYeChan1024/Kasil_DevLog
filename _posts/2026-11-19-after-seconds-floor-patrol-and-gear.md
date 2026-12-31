@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 지하 다섯 층의 탈출 동선과 경비 교대"
+title: "261119_일일개발일지_After Seconds 지하 다섯 층의 탈출 동선과 경비 교대"
 date: 2026-11-19 17:59:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, AfterSeconds, 잠입, 경비AI, 위치교환, 아이템, 씬전환]
+tags: ["Unity","After Seconds","잠입","경비AI","위치교환","아이템","씬전환"]
 description: "지하 다섯 층의 상행 조건을 연결하고 경비가 교대할 때 장비를 인계하도록 함. 실험체 두 명과 진압봉을 배치하고, 명중부터 3초 뒤 위치 교환까지 플레이로 확인함."
 toc: true
 ---

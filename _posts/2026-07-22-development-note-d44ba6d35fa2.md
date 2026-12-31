@@ -1,8 +1,8 @@
 ---
 title: "2026-07-22_SceneController_script_compare"
 date: 2026-07-22 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: b88e064 파일: Assets/02_Scripts/Manager/Manager/SceneController.cs cs /// /// 모든 씬 전환을 관리하는 인스턴스 클래스 /// using UnityEngine; using UnityEngine.Sc"
 description: "1. 이전 스크립트 전체 기준: b88e064 파일: Assets/02_Scripts/Manager/Manager/SceneController.cs cs /// /// 모든 씬 전환을 관리하는 인스턴스 클래스 /// using UnityEngine; using UnityEngine.Sc"
 published: true

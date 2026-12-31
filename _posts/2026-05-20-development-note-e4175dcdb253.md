@@ -1,8 +1,8 @@
 ---
-title: "2026-05-20 개발 메모"
+title: "260520_ 학습노트_Photon 룸 리스트 UI·RPC·버그 수정"
 date: 2026-05-20 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity 네트워크","Unity UI"]
+tags: ["Notion 이전","Unity","Unity 네트워크","Unity UI","Room List","RPC","디버깅","Elice"]
 excerpt: "Photon 네트워킹 복습 문제를 풀고, 룸 리스트 UI 구현과 버그 수정 내용을 정리했다."
 description: "Photon 네트워킹 복습 문제를 풀고, 룸 리스트 UI 구현과 버그 수정 내용을 정리했다."
 published: true

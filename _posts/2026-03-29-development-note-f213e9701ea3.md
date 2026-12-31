@@ -1,8 +1,8 @@
 ---
-title: "블렌더 기초"
+title: "260329_ 학습노트_Blender 인터페이스·화면·편집 모드"
 date: 2026-03-29 12:00:00 +0900
-categories: ["개발 메모", "Blender"]
-tags: ["Notion 이전", "Blender"]
+categories: ["개발 메모","Blender","학습 기록","Elice","Blender 기초"]
+tags: ["Notion 이전","Blender","Blender 기초","뷰포트","아웃라이너","Edit Mode","Elice"]
 excerpt: "블렌더 인터페이스와 화면 조작, 편집 모드의 기본 도구를 학습하며 복습할 항목을 정리했다."
 description: "블렌더 인터페이스와 화면 조작, 편집 모드의 기본 도구를 학습하며 복습할 항목을 정리했다."
 published: true

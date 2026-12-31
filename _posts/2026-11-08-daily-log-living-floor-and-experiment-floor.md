@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 생활층과 실험층을 나누고 나니 필요한 설비가 달라짐"
+title: "261108_ 데일리로그_생활층과 실험층을 나누고 나니 필요한 설비가 달라짐"
 date: 2026-11-08 23:10:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, 환경제작, 레벨디자인, 실험실, 명명규칙]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","환경제작","레벨디자인","실험실","명명규칙"]
 description: "B5와 B4의 역할을 나누고, 실험체·경비·연구원의 입장에서 실험 공간을 구성한 기록."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
 title: "mos.A.I.c 에피소드별 사운드 요약표"
 date: 2026-04-02 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","mos.A.I.c","Unity"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "에피소드별 감정에 맞춰 환경음과 발소리의 톤을 설계하고 믹서·스냅샷 설정 방향을 정리했다."
 description: "에피소드별 감정에 맞춰 환경음과 발소리의 톤을 설계하고 믹서·스냅샷 설정 방향을 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "인사이트"
+title: "261022_ 인사이트_3초 지연 사격 아이디어와 After Seconds 프로토타입"
 date: 2026-10-22 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["인사이트","개발 메모","게임 기획","After Seconds"]
+tags: ["Notion 이전","게임 기획","After Seconds","인사이트","지연","프로토타입"]
 excerpt: "총을 쏘면 3초 뒤에 나가는 게임 아이디어와 After Seconds 프로토타입 첨부 기록."
 description: "총을 쏘면 3초 뒤에 나가는 게임 아이디어와 After Seconds 프로토타입 첨부 기록."
 published: true

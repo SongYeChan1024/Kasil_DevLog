@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 플레이어 리깅과 걷기 애니메이션 연결"
+title: "261029_일일개발일지_After Seconds 플레이어 리깅과 걷기 애니메이션 연결"
 date: 2026-10-29 18:00:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, CSharp, Animator, 리깅, 애니메이션, 의사코드]
+tags: ["Unity","CSharp","Animator","리깅","애니메이션","의사코드","After Seconds"]
 description: "플레이어 더미의 하체 리깅을 보정하고 입력과 Animator를 연결한 기록. Root Motion 회전 오차와 걷기 높이·속도·반복 구간 문제를 확인하고 수정했다."
 ---
 

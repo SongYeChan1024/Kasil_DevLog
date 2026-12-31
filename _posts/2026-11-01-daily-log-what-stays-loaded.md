@@ -1,8 +1,8 @@
 ---
-title: "다음 씬을 열면 지금 열려 있는 건 어떻게 될까"
+title: "261101_ 데일리로그_다음 씬을 열면 지금 열려 있는 건 어떻게 될까"
 date: "2026-11-01"
-categories: [데일리로그]
-tags: [Unity, 씬, 학습 메모]
+categories: ["데일리로그","Project DOB"]
+tags: ["Unity","씬","학습 메모","Project DOB"]
 description: "프로젝트의 씬을 나누면서 이동할 곳과 계속 켜 둘 곳을 따로 생각해 본 메모."
 ---
 

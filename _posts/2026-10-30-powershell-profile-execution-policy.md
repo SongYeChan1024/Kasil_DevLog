@@ -1,8 +1,8 @@
 ---
 title: "[PowerShell] 시작 스크립트가 안 돌 때 — 실행 정책과 명령어 따로 만들기"
 date: 2026-10-30 10:00:00 +0900
-categories: ["에이전트 사용"]
-tags: ["PowerShell", "Windows", "Claude Code", "환경 설정"]
+categories: ["에이전트 사용","개발 도구"]
+tags: ["PowerShell","Windows","Claude Code","환경 설정","개발 도구","실행 정책"]
 ---
 
 PowerShell 창을 열면 Claude Code가 바로 켜지도록 시작 스크립트(프로필)를 적어 두었는데, 창을 열어도 아무 일도 일어나지 않았다. 원인과 우회 방법을 정리해 둔다.

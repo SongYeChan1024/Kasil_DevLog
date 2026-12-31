@@ -1,8 +1,8 @@
 ---
 title: "사운드 매니저 딕셔너리 구조 리팩토링 정리"
 date: 2026-04-21 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","mos.A.I.c","Unity"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "씬 이름을 키로 SoundProfile을 조회하도록 바꾸고 씬 사운드 적용을 SoundManager로 모은 과정을 정리했다."
 description: "씬 이름을 키로 SoundProfile을 조회하도록 바꾸고 씬 사운드 적용을 SoundManager로 모은 과정을 정리했다."
 published: true

@@ -1,7 +1,7 @@
 ---
-title: "물길을 막고 나서 손을 떼야 함"
+title: "261216_ 데일리로그_물길을 막고 나서 손을 떼야 함"
 date: 2026-12-16 23:00:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 퍼즐, 조작]
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "2026-07-06_enemy_patrol_return_scene_fix_script_compare"
 date: 2026-07-06 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 문서 개요 이 문서는 2026년 7월 6일 기준 진행한 패트롤 테스트 씬 연동 , 적 조사/복귀 구조 개선 , 청각 차단 판정 추가 , 적 HP UI 개체 분리 , ExitPoint 타이머 예외 대응 작업을 스크립트 비교 형식으로 정리한 문서이다. 문서 형식은 이전 스크립트 -> "
 description: "1. 문서 개요 이 문서는 2026년 7월 6일 기준 진행한 패트롤 테스트 씬 연동 , 적 조사/복귀 구조 개선 , 청각 차단 판정 추가 , 적 HP UI 개체 분리 , ExitPoint 타이머 예외 대응 작업을 스크립트 비교 형식으로 정리한 문서이다. 문서 형식은 이전 스크립트 -> "
 published: true

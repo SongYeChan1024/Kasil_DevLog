@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 연구소 시안에서 Unity 계층 분리까지"
+title: "261026_일일개발일지_After Seconds 연구소 시안에서 Unity 계층 분리까지"
 date: 2026-10-26 23:34:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, CSharp, 아키텍처, asmdef, 프로토타입]
+tags: ["Unity","CSharp","아키텍처","asmdef","프로토타입","After Seconds"]
 ---
 
 ## 오늘의 목표

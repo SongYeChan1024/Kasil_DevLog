@@ -1,8 +1,8 @@
 ---
 title: "2026-06-23 회의 기록"
 date: 2026-06-23 12:00:00 +0900
-categories: ["회의 기록", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["회의 기록","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "전자서명 완료를 확인하고, Unity 에셋 구매 예산과 우선순위 및 개발 착수 준비 사항을 논의했다."
 description: "전자서명 완료를 확인하고, Unity 에셋 구매 예산과 우선순위 및 개발 착수 준비 사항을 논의했다."
 published: true

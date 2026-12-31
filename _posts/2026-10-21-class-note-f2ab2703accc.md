@@ -1,8 +1,8 @@
 ---
-title: "NCAI Blender 실습 이미지와 과제 첨부 기록"
+title: "261021_ 학습노트_NCAI Blender 실습 과제와 첨부 기록"
 date: 2026-10-21 12:00:00 +0900
-categories: ["수업 노트", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["수업 노트","학습 기록","NCAI","Blender 기초","3D 제작","Blender"]
+tags: ["Notion 이전","학습 기록","Blender 기초","3D 제작","Blender","실습 첨부","NCAI"]
 excerpt: "NCAI Blender 실습 이미지와 과제 첨부 기록. 원본 Blender 파일과 압축 파일은 별도로 로컬에 보관했다."
 description: "NCAI Blender 실습 이미지와 과제 첨부 기록. 원본 Blender 파일과 압축 파일은 별도로 로컬에 보관했다."
 published: true

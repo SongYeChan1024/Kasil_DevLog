@@ -1,8 +1,8 @@
 ---
 title: "P0.5_꿈식자_에너미_전투_시야_가이드"
 date: 2026-07-01 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","학습 기록"]
+tags: ["Notion 이전","학습 기록","침몽도시: 루시드 다이버"]
 excerpt: "첨부 자료"
 description: "첨부 자료"
 published: true

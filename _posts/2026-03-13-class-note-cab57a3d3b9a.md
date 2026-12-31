@@ -1,8 +1,8 @@
 ---
-title: "2026-03-13_엘리스 수업 메모"
+title: "260313_ 학습노트_AI 팀 프로젝트 준비·직렬화·테스트"
 date: 2026-03-13 12:00:00 +0900
-categories: ["수업 노트", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["수업 노트","Unity","학습 기록","Elice","프로젝트 관리","Unity 네트워크","Unity 저장·씬"]
+tags: ["Notion 이전","Unity","프로젝트 관리","Unity 네트워크","Unity 저장·씬","AI","직렬화","데이터 로드","Elice"]
 excerpt: "AI를 포함한 팀 프로젝트의 준비사항과 네트워크 게임의 직렬화·데이터 로드·테스트 절차를 정리했다."
 description: "AI를 포함한 팀 프로젝트의 준비사항과 네트워크 게임의 직렬화·데이터 로드·테스트 절차를 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "2026-03-09_엘리스 수업 메모"
+title: "260309_ 학습노트_디지털 휴먼·렌더링·립싱크·FK와 IK"
 date: 2026-03-09 12:00:00 +0900
-categories: ["수업 노트", "Unreal"]
-tags: ["Notion 이전", "Unreal"]
+categories: ["수업 노트","ZombieSurvivor","Unreal","학습 기록","Elice","Unity 애니메이션","Unity 그래픽스","Unity"]
+tags: ["Notion 이전","Unreal","ZombieSurvivor","Unity 애니메이션","Unity 그래픽스","Digital Human","Lip Sync","FK","IK","Elice","Unity"]
 excerpt: "디지털 휴먼의 피부·헤어·립싱크 표현과 Unity에서의 FK·IK 활용을 학습한 기록이다."
 description: "디지털 휴먼의 피부·헤어·립싱크 표현과 Unity에서의 FK·IK 활용을 학습한 기록이다."
 published: true

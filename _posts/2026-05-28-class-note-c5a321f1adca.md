@@ -1,8 +1,8 @@
 ---
-title: "2D 실습 프로젝트 기획서"
+title: "260528_ 학습노트_눈 피하기 2D 게임 기획과 Firebase"
 date: 2026-05-28 12:00:00 +0900
-categories: ["수업 노트", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["수업 노트","게임 기획","눈 피하기 2D 실습","학습 기록","Elice","Unity 게임플레이","Unity 데이터·서버","게임 기획 방법론","Unity"]
+tags: ["Notion 이전","게임 기획","눈 피하기 2D 실습","Unity 게임플레이","Unity 데이터·서버","게임 기획 방법론","Firebase","2D","체력","게임 오버","Elice","Unity"]
 excerpt: "가로로 이동하며 눈을 피하는 2D 게임의 체력·피격·게임 오버 규칙과 Firebase 데이터 저장 항목을 정리했다."
 description: "가로로 이동하며 눈을 피하는 2D 게임의 체력·피격·게임 오버 규칙과 Firebase 데이터 저장 항목을 정리했다."
 published: true

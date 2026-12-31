@@ -1,8 +1,8 @@
 ---
 title: "코드 변경 사항 기록"
 date: 2026-06-23 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "플레이어가 항상 마우스 커서를 바라보도록 회전 구조를 바꾸고, 관련 코드 변경 이유와 동작을 정리했다."
 description: "플레이어가 항상 마우스 커서를 바라보도록 회전 구조를 바꾸고, 관련 코드 변경 이유와 동작을 정리했다."
 published: true

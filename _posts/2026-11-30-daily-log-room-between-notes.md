@@ -1,8 +1,8 @@
 ---
-title: "영업 BGM의 첫 10초가 좋았던 이유"
+title: "261130_ 데일리로그_영업 BGM의 첫 10초가 좋았던 이유"
 date: 2026-11-30 17:13:00 +0900
-categories: [데일리로그]
-tags: [게임 사운드, BGM, 듣기]
+categories: ["데일리로그","Project DOB"]
+tags: ["게임 사운드","BGM","듣기","Project DOB"]
 description: "영업 음악의 도입부를 듣고, 뒤에도 이어졌으면 하는 게 정확히 무엇인지 짚어 본 기록."
 ---
 

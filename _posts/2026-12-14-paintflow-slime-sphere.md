@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 슬라임 정점을 1,502개에서 515개로 줄여 봄"
+title: "261214_일일개발일지_PaintFlow 슬라임 정점을 1,502개에서 515개로 줄여 봄"
 date: 2026-12-14 19:18:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 슬라임, 메시변형, 성능측정]

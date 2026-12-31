@@ -1,9 +1,9 @@
 ---
-title: "[After Seconds] 일일개발일지 — 양손 동작부터 줍고 다시 던지기까지"
+title: "261117_일일개발일지_After Seconds 양손 동작부터 줍고 다시 던지기까지"
 date: 2026-11-17 12:30:00 +0900
 last_modified_at: 2026-11-17 18:02:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, CSharp, 일인칭, 투척, 인벤토리, Rigidbody, SphereCast, InputSystem, VARCO, 검증]
+tags: ["Unity","CSharp","일인칭","투척","인벤토리","Rigidbody","SphereCast","InputSystem","VARCO","검증","After Seconds"]
 description: "양손과 하체 표시, VARCO 동작, 짧은 투척선과 접촉 원, 아래로 굴리기를 보완함. F 줍기·Q 내려놓기·휠 선택·5개 소지품과 같은 물건 재획득까지 연결하고 검증함."
 toc: true
 ---

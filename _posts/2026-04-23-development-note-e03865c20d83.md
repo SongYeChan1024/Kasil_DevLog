@@ -1,8 +1,8 @@
 ---
 title: "체스리스트"
 date: 2026-04-23 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","mos.A.I.c","Unity"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "탑다운 리듬 퍼즐을 씬에 연결한 뒤 확인할 프리팹·인스펙터 설정과 테스트 순서를 정리했다."
 description: "탑다운 리듬 퍼즐을 씬에 연결한 뒤 확인할 프리팹·인스펙터 설정과 테스트 순서를 정리했다."
 published: true

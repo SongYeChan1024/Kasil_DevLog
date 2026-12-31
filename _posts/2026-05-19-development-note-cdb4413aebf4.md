@@ -1,8 +1,8 @@
 ---
-title: "Roblox·Photon 네트워크 게임 개발 실습"
+title: "260519_ 학습노트_Roblox Studio·Photon 네트워크 실습"
 date: 2026-05-19 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","메타버스","Unity 네트워크","Unity UI"]
+tags: ["Notion 이전","Unity","메타버스","Unity 네트워크","Unity UI","Roblox","Photon","Master Client","Elice"]
 excerpt: "Roblox Studio 실습과 Photon 네트워크 게임 개발을 진행하고, 마스터 클라이언트와 UI 구성 개념을 정리했다."
 description: "Roblox Studio 실습과 Photon 네트워크 게임 개발을 진행하고, 마스터 클라이언트와 UI 구성 개념을 정리했다."
 published: true

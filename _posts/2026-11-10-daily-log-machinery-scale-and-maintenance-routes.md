@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 기계실을 채우는 기준과 점검하는 사람의 동선"
+title: "261110_ 데일리로그_기계실을 채우는 기준과 점검하는 사람의 동선"
 date: 2026-11-10 18:00:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 레벨디자인, 환경제작]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","레벨디자인","환경제작"]
 description: "B2 기계층의 설비 크기와 천장 배관을 보강하면서 공간을 채우는 기준을 다시 잡은 기록."
 toc: true
 ---

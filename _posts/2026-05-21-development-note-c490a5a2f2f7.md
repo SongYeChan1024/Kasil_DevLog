@@ -1,8 +1,8 @@
 ---
-title: "2026-05-21 개발 메모"
+title: "260521_ 학습노트_제페토 수익 구조·Photon 소유권과 보간"
 date: 2026-05-21 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","메타버스","Unity 네트워크"]
+tags: ["Notion 이전","Unity","메타버스","Unity 네트워크","ZEPETO","ARPU","Ownership","Interpolation","재접속","Elice"]
 excerpt: "제페토 플랫폼의 비즈니스 모델과 개발 준비 과정을 살펴보고, Photon 네트워킹 문제의 대응 방식을 정리했다."
 description: "제페토 플랫폼의 비즈니스 모델과 개발 준비 과정을 살펴보고, Photon 네트워킹 문제의 대응 방식을 정리했다."
 published: true

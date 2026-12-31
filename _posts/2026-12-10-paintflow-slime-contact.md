@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 슬라임이 얇은 벽과 버킷 턱을 감싸도록 수정함"
+title: "261210_일일개발일지_PaintFlow 슬라임이 얇은 벽과 버킷 턱을 감싸도록 수정함"
 date: 2026-12-10 17:21:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 슬라임, 충돌처리, 메시변형]

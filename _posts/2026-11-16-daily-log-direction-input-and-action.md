@@ -1,9 +1,9 @@
 ---
-title: "[데일리 로그] 방향을 구하는 것과 행동을 정하는 것"
+title: "261116_ 데일리로그_방향을 구하는 것과 행동을 정하는 것"
 date: 2026-11-16 18:00:00 +0900
 last_modified_at: 2026-11-17 13:23:00 +0900
-categories: [데일리로그]
-tags: [Unity, CSharp, 벡터, 쿼터니언, 좌표계, AfterSeconds, 점프, 투척]
+categories: ["데일리로그","After Seconds"]
+tags: ["Unity","CSharp","벡터","쿼터니언","좌표계","After Seconds","점프","투척"]
 description: "벡터·회전·좌표계 수업을 개인 프로젝트의 점프와 투척에 연결함. 입력 하나보다 지금 어떤 상태인지 먼저 정리해야 했던 부분을 기록함."
 toc: true
 ---

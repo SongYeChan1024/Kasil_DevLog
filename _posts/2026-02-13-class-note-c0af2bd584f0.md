@@ -1,8 +1,8 @@
 ---
-title: "2026-02-13_엘리스 수업"
+title: "260213_ 학습노트_드로 콜·배칭·LOD·const와 readonly"
 date: 2026-02-13 12:00:00 +0900
-categories: ["수업 노트", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["수업 노트","CSharp","학습 기록","Elice","Unity 최적화","C# 기초","Unity 물리·충돌","C#","Unity"]
+tags: ["Notion 이전","CSharp","Unity 최적화","C# 기초","Unity 물리·충돌","Draw Call","Batching","LOD","const","readonly","Collision Layer","Elice","C#","Unity"]
 excerpt: "드로 콜과 배칭, LOD, 충돌 레이어 등 Unity 최적화 개념과 const·readonly의 차이를 정리했다."
 description: "드로 콜과 배칭, LOD, 충돌 레이어 등 Unity 최적화 개념과 const·readonly의 차이를 정리했다."
 published: true

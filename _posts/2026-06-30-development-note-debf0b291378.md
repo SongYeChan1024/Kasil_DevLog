@@ -1,8 +1,8 @@
 ---
 title: "코드 변경사항 기록//0630"
 date: 2026-06-30 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "적의 시야각·벽 차폐 인식과 Scene 뷰 시야 표시를 복원하고, 추적 및 공격 판정의 변경점을 정리했다."
 description: "적의 시야각·벽 차폐 인식과 Scene 뷰 시야 표시를 복원하고, 추적 및 공격 판정의 변경점을 정리했다."
 published: true

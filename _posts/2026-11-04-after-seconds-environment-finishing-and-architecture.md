@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 소품 마감과 6개 층 건축 외형 교체"
+title: "261104_일일개발일지_After Seconds 소품 마감과 6개 층 건축 외형 교체"
 date: 2026-11-04 18:40:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 환경제작, 모델링, 텍스처, 프리팹, 안티앨리어싱, 모델검수]
+tags: ["Unity","Blender","환경제작","모델링","텍스처","프리팹","안티앨리어싱","모델검수","After Seconds"]
 description: "소품 모서리와 작업대 색을 보정하고, 벽·문틀 겹침 보수와 6개 층 건축 마감을 반영함. 수정 전후 화면과 저장 후 검사, 남은 플레이·성능 검수 기록."
 toc: true
 ---

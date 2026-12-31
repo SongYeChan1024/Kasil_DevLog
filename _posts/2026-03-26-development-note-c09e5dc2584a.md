@@ -1,8 +1,8 @@
 ---
 title: "오늘 할일 2026-03-26"
 date: 2026-03-26 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "에피소드 3-2 기획서 공유와 3-3 맵 기획, 맵 병합 이후 후속 작업을 정리했다."
 description: "에피소드 3-2 기획서 공유와 3-3 맵 기획, 맵 병합 이후 후속 작업을 정리했다."
 published: true

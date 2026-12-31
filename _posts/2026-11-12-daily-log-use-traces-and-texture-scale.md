@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 책상 위 배치와 폐공장의 흔적"
+title: "261112_ 데일리로그_책상 위 배치와 폐공장의 흔적"
 date: 2026-11-12 17:41:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 공간설계, 환경제작, 텍스처]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","공간설계","환경제작","텍스처"]
 description: "책상 위 소품과 폐공장을 보면서 사용자의 방향, 장소의 현재 용도, 표면 무늬의 크기를 따로 확인해야 한다는 점을 정리함."
 toc: true
 ---

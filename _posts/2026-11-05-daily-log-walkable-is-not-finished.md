@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 걸어갈 수 있는 맵과 게임에 쓸 수 있는 맵"
+title: "261105_ 데일리로그_걸어갈 수 있는 맵과 게임에 쓸 수 있는 맵"
 date: 2026-11-05 23:59:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, 레벨디자인, 플레이테스트, 작업기록]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","레벨디자인","플레이테스트","작업기록"]
 description: "B5 재검수와 B4 제작을 마치며, 통행 검사와 실제 잠입 플레이의 차이를 정리한 메모."
 toc: true
 ---

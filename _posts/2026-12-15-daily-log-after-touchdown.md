@@ -1,7 +1,7 @@
 ---
-title: "발판에 닿고 나서 0.25초"
+title: "261215_ 데일리로그_발판에 닿고 나서 0.25초"
 date: 2026-12-15 21:00:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 슬라임, 점프, 조작감]
 ---
 

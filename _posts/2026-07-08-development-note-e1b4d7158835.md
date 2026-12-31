@@ -1,8 +1,8 @@
 ---
 title: "코드변경사항 기록//0708"
 date: 2026-07-08 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","학습 기록"]
+tags: ["Notion 이전","학습 기록","침몽도시: 루시드 다이버"]
 excerpt: "2026-07-08\\_artifact\\_script\\_full\\_compare 2026-07-08\\_artifact\\_inventory\\_equipment\\_code\\_review 1. 문서 개요 이 문서는 2026년 7월 8일 기준으로 진행한 아티팩트 아이템 루팅 및 장착 시스템 구현"
 description: "2026-07-08\\_artifact\\_script\\_full\\_compare 2026-07-08\\_artifact\\_inventory\\_equipment\\_code\\_review 1. 문서 개요 이 문서는 2026년 7월 8일 기준으로 진행한 아티팩트 아이템 루팅 및 장착 시스템 구현"
 published: true

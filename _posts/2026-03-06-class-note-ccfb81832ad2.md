@@ -1,8 +1,8 @@
 ---
 title: "| Unity Runner 게임 기획서"
 date: 2026-03-06 12:00:00 +0900
-categories: ["수업 노트", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["수업 노트","Unity Runner","Unity"]
+tags: ["Notion 이전","Unity","Unity Runner"]
 excerpt: "Unity Runner 실습의 발판·장애물·점수·입력·UI 요구사항과 게임 흐름을 정리한 기획서다."
 description: "Unity Runner 실습의 발판·장애물·점수·입력·UI 요구사항과 게임 흐름을 정리한 기획서다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B5 돔 구조·장비 보강과 복도 안내선 정리"
+title: "261108_일일개발일지_After Seconds B5 돔 구조·장비 보강과 복도 안내선 정리"
 date: 2026-11-08 05:01:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 레벨디자인, 환경제작, 모델링, PBR, 안내선, 모델검수]
+tags: ["Unity","Blender","레벨디자인","환경제작","모델링","PBR","안내선","모델검수","After Seconds"]
 description: "보안관제동부터 B5의 나머지 돔과 수직 코어를 제작하고, 방의 운용 목적과 프랍을 보강한 뒤 안내선을 복도로 한정한 작업 기록."
 toc: true
 ---

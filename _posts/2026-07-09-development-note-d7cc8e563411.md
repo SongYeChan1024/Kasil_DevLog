@@ -1,8 +1,8 @@
 ---
 title: "2026-07-09_script_full_compare"
 date: 2026-07-09 12:00:00 +0900
-categories: ["개발 메모", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","CSharp","C#"]
+tags: ["Notion 이전","CSharp","침몽도시: 루시드 다이버","C#"]
 excerpt: "2026-07-09\\_script\\_full\\_compare 1. 문서 개요 이 문서는 2026년 7월 9일 알파 시연 준비 과정에서 변경된 주요 C 스크립트를 이전 스크립트 -> 변경 설명 -> 현재 스크립트 순서로 비교하기 위한 기록입니다. 비교 기준 이전 커밋: d7ffbe3 현재"
 description: "2026-07-09\\_script\\_full\\_compare 1. 문서 개요 이 문서는 2026년 7월 9일 알파 시연 준비 과정에서 변경된 주요 C 스크립트를 이전 스크립트 -> 변경 설명 -> 현재 스크립트 순서로 비교하기 위한 기록입니다. 비교 기준 이전 커밋: d7ffbe3 현재"
 published: true

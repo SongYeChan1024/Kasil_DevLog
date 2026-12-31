@@ -1,8 +1,8 @@
 ---
 title: "2026-07-22_ResultManager_script_compare"
 date: 2026-07-22 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: dd3a3c0 파일: Assets/02_Scripts/Manager/Manager/ResultManager.cs cs ﻿/// /// 인게임 세션 종료 시 데이터 변동을 관리하는 클래스 /// (탈출 성공 여부, 플레이 타임, 인벤토리 및 퀵슬롯, 동조율"
 description: "1. 이전 스크립트 전체 기준: dd3a3c0 파일: Assets/02_Scripts/Manager/Manager/ResultManager.cs cs ﻿/// /// 인게임 세션 종료 시 데이터 변동을 관리하는 클래스 /// (탈출 성공 여부, 플레이 타임, 인벤토리 및 퀵슬롯, 동조율"
 published: true

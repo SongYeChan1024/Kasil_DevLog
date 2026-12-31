@@ -1,8 +1,8 @@
 ---
 title: "Episode 3 - 기본 구조도"
 date: 2026-03-17 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "첨부 자료"
 description: "첨부 자료"
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "26-03-17_일일 회고록"
+title: "260317_ 데일리로그_에피소드 3 퍼즐과 에셋 후보"
 date: 2026-03-17 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "Unity"]
+categories: ["데일리로그","mos.A.I.c"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "스토리와 게임 진행 방식을 논의하고 에피소드 3의 환경·악기·퍼즐용 에셋 후보를 정리했다."
 description: "스토리와 게임 진행 방식을 논의하고 에피소드 3의 환경·악기·퍼즐용 에셋 후보를 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
 title: "최종 발표 대본"
 date: 2026-04-29 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "에피소드 3-2 리듬 퍼즐의 리뉴얼과 초기화·채보 시간 보정 등 동기화 구현 포인트를 정리했다."
 description: "에피소드 3-2 리듬 퍼즐의 리뉴얼과 초기화·채보 시간 보정 등 동기화 구현 포인트를 정리했다."
 published: true

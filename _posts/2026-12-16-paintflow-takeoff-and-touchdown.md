@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 노란 선에서 뛸까, 벨트 끝까지 갈까?"
+title: "261216_일일개발일지_PaintFlow 노란 선에서 뛸까, 벨트 끝까지 갈까?"
 date: 2026-12-16 21:16:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 슬라임, 점프, 아케이드]

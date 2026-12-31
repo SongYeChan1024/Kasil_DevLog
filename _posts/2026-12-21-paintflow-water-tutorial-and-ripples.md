@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 물이 흐르는 로비에서 조작 익히기"
+title: "261221_일일개발일지_PaintFlow 물이 흐르는 로비에서 조작 익히기"
 date: 2026-12-21 02:00:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 물 표현, 튜토리얼]

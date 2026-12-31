@@ -1,8 +1,8 @@
 ---
 title: "새 페이지"
 date: 2026-04-24 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "게임 프로젝트의 진행 상황을 발표하고 스테이지 리뉴얼·AI 프롬프트·QA 및 디버깅 항목을 논의했다."
 description: "게임 프로젝트의 진행 상황을 발표하고 스테이지 리뉴얼·AI 프롬프트·QA 및 디버깅 항목을 논의했다."
 published: true

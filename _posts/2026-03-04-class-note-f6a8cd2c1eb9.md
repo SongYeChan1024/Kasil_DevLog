@@ -1,8 +1,8 @@
 ---
-title: "2026-03-04_엘리스 수업 메모"
+title: "260304_ 학습노트_적 시야 추적·라이트 베이킹"
 date: 2026-03-04 12:00:00 +0900
-categories: ["수업 노트", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["수업 노트","Unity","학습 기록","Elice","Unity AI","Unity 그래픽스"]
+tags: ["Notion 이전","Unity","Unity AI","Unity 그래픽스","시야각","Raycast","NavMesh","Light Baking","Elice"]
 excerpt: "적 AI의 시야 기반 추적과 에디터 시각화를 실습하고 Unity 조명 모드와 라이트 베이킹을 정리했다."
 description: "적 AI의 시야 기반 추적과 에디터 시각화를 실습하고 Unity 조명 모드와 라이트 베이킹을 정리했다."
 published: true

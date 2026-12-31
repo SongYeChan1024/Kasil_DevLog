@@ -1,8 +1,8 @@
 ---
-title: "2026-02-12_Elice수업 학습 내용"
+title: "260212_ 학습노트_Cinemachine·조명·스카이박스"
 date: 2026-02-12 12:00:00 +0900
-categories: ["수업 노트", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["수업 노트","Unity","학습 기록","Elice","Unity 카메라","Unity 그래픽스"]
+tags: ["Notion 이전","Unity","Unity 카메라","Unity 그래픽스","Cinemachine","FreeLook","조명","스카이박스","Elice"]
 excerpt: "Cinemachine 카메라 연출과 머티리얼·조명·스카이박스의 기본 개념을 정리했다."
 description: "Cinemachine 카메라 연출과 머티리얼·조명·스카이박스의 기본 개념을 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "데일리 로그 260508"
+title: "260508_ 데일리로그_XR 손 애니메이션·입력·로코모션"
 date: 2026-05-08 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "Unity"]
+categories: ["데일리로그","학습 기록","Elice","Unity XR","Unity 입력·이동","Unity 애니메이션","Unity"]
+tags: ["Notion 이전","Unity","Unity XR","Unity 입력·이동","Unity 애니메이션","Grip","Pinch","Locomotion","Input System","Elice"]
 excerpt: "Unity XR의 손 모델과 입력 바인딩을 점검하고, 손 애니메이션·이동·회전·텔레포트·등반 기능의 연결을 실습했다."
 description: "Unity XR의 손 모델과 입력 바인딩을 점검하고, 손 애니메이션·이동·회전·텔레포트·등반 기능의 연결을 실습했다."
 published: true

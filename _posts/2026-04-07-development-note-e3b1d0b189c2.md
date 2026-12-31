@@ -1,8 +1,8 @@
 ---
 title: "시나리오 리뉴얼 Ep-2 사라진 그림"
 date: 2026-04-07 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "사라진 그림 에피소드의 작업실·시점 퍼즐·색 조합 퍼즐과 기억 복원 컷씬을 구성했다."
 description: "사라진 그림 에피소드의 작업실·시점 퍼즐·색 조합 퍼즐과 기억 복원 컷씬을 구성했다."
 published: true

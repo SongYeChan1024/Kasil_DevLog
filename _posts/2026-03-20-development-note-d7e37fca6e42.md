@@ -1,8 +1,8 @@
 ---
 title: "Moz.A.I.c 시나리오"
 date: 2026-03-20 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "파편화된 기억 공간에서 이야기를 복원해 가는 Moz.A.I.c의 전체 줄거리와 에피소드 흐름을 정리했다."
 description: "파편화된 기억 공간에서 이야기를 복원해 가는 Moz.A.I.c의 전체 줄거리와 에피소드 흐름을 정리했다."
 published: true

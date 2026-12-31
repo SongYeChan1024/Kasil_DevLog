@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B3 시료층 보수와 B2 기계층 연결, 크라우칭 블렌딩"
+title: "261109_일일개발일지_After Seconds B3 시료층 보수와 B2 기계층 연결, 크라우칭 블렌딩"
 date: 2026-11-09 17:31:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, VARCO, 레벨디자인, 환경제작, CharacterController, Animator, BlendTree]
+tags: ["Unity","Blender","VARCO","레벨디자인","환경제작","CharacterController","Animator","BlendTree","After Seconds"]
 description: "B5/B4 표면과 실험 설비 보수, B3 통로 중첩·밀도 개선, B2 전체 연결과 크라우칭 애니메이션 구현 기록."
 toc: true
 ---

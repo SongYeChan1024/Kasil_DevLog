@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 귀환 장면 네 장과 도장 한 번"
+title: "261127_일일개발일지_Project DOB 귀환 장면 네 장과 도장 한 번"
 date: 2026-11-27 17:15:00 +0900
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, 귀환 보고, 사운드, VARCO Sound]

@@ -1,8 +1,8 @@
 ---
 title: "Codex와 Claude Code에서 팀 Notion 기획서 읽기"
 date: 2026-11-23 17:00:00 +0900
-categories: [기술 스택, 협업 도구]
-tags: [Notion, MCP, Codex, Claude Code, OAuth]
+categories: ["기술 스택","협업 도구","AI·에이전트","개발 도구"]
+tags: ["Notion","MCP","Codex","Claude Code","OAuth","AI·에이전트","개발 도구","Claude"]
 ---
 
 팀 기획서를 보면서 코드를 확인할 때마다 Notion 앱이 앞으로 튀어나왔음. 원했던 건 작업하던 창을 그대로 두고 터미널에서 기획서 한 문장을 확인하는 것. 그래서 두 CLI를 Notion이 운영하는 MCP 서버에 직접 연결해 봄.

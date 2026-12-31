@@ -1,9 +1,9 @@
 ---
-title: "[데일리 로그] 보이는 손에서 다시 주울 수 있는 물건까지"
+title: "261117_ 데일리로그_보이는 손에서 다시 주울 수 있는 물건까지"
 date: 2026-11-17 12:30:00 +0900
 last_modified_at: 2026-11-17 18:02:00 +0900
-categories: [데일리로그]
-tags: [Unity, CSharp, 입력, 충돌, AfterSeconds, 일인칭, 투척, 인벤토리, 검증]
+categories: ["데일리로그","After Seconds"]
+tags: ["Unity","CSharp","입력","충돌","After Seconds","일인칭","투척","인벤토리","검증"]
 description: "입력과 실제 동작을 맞추는 과정에서 조작 단계와 안내를 줄임. 아래로 굴리기, 같은 물건 재획득, 설정값과 측정값의 구분까지 이어서 기록함."
 toc: true
 ---

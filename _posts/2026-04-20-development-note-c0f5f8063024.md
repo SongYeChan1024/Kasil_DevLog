@@ -1,8 +1,8 @@
 ---
 title: "사운드 구조 정리"
 date: 2026-04-20 12:00:00 +0900
-categories: ["개발 메모", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["개발 메모","mos.A.I.c","CSharp","C#"]
+tags: ["Notion 이전","CSharp","mos.A.I.c","C#"]
 excerpt: "현재 사운드 시스템의 enum·리스트·딕셔너리 역할을 구분하고 리팩토링할 부분을 정리했다."
 description: "현재 사운드 시스템의 enum·리스트·딕셔너리 역할을 구분하고 리팩토링할 부분을 정리했다."
 published: true

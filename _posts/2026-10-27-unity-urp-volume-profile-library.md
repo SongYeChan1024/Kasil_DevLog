@@ -1,15 +1,8 @@
 ---
-title: "[Unity] 템플릿용 URP 후처리 볼륨 프로필 보관"
+title: "261027_일일개발일지_Unity 템플릿 템플릿용 URP 후처리 볼륨 프로필 보관"
 date: 2026-10-27 09:30:00 +0900
-categories:
-  - 개발일지
-  - Unity 템플릿
-tags:
-  - Unity
-  - URP
-  - Volume
-  - 후처리
-  - 템플릿
+categories: ["개발일지","Unity 템플릿","학습 기록","Unity 그래픽스","Unity"]
+tags: ["Unity","URP","Volume","후처리","템플릿","Unity 그래픽스","Unity 템플릿","Volume Profile","Post Processing"]
 ---
 
 새 프로젝트의 기본 템플릿을 만들 때 재사용하려고 LightBake 프로젝트의 Volume Profile을 모았다. 프로필은 이미 `.asset`으로 저장되어 있어, 설정값과 하위 Volume Component를 그대로 보존하고 참조하는 LUT·텍스처와 `.meta`를 함께 패키지로 묶었다.

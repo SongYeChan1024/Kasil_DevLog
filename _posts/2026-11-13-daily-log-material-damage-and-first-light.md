@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 부서진 재질과 처음 마주한 빛"
+title: "261113_ 데일리로그_부서진 재질과 처음 마주한 빛"
 date: 2026-11-13 15:57:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 환경제작, 모델링, 재질, 석양]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","환경제작","모델링","재질","석양"]
 description: "지붕의 파손과 기계의 연결, 표면 마모를 다시 보며 디테일의 기준을 정리함. 폐공장을 나와 처음 빛을 마주하는 장면까지 이어서 생각해 봄."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
-title: "2026-05-18 개발 메모"
+title: "260518_ 학습노트_메타버스와 제페토 개발 입문"
 date: 2026-05-18 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","메타버스"]
+tags: ["Notion 이전","Unity","메타버스","ZEPETO","Elice"]
 excerpt: "메타버스의 개념과 플랫폼별 차이를 학습하고, 제페토 개발 입문 내용을 정리했다."
 description: "메타버스의 개념과 플랫폼별 차이를 학습하고, 제페토 개발 입문 내용을 정리했다."
 published: true

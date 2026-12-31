@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 일곱 씬의 역할을 나누고 가산 로딩을 준비함"
+title: "261101_일일개발일지_Project DOB 일곱 씬의 역할을 나누고 가산 로딩을 준비함"
 date: "2026-11-01"
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, Unity, 씬 로딩]

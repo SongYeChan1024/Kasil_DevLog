@@ -1,8 +1,8 @@
 ---
 title: "2026-07-20_InventoryItemPlacementPolicy_script_compare"
 date: 2026-07-20 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","학습 기록"]
+tags: ["Notion 이전","학습 기록","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 신규 파일로 이전 스크립트가 없습니다. 생성 커밋: 6e5f262 파일: Assets/02_Scripts/Define/InventoryItemPlacementPolicy.cs 2. 변경 설명 아이템 종류별 배치 규칙을 한곳에 모은 공통 정책입니다. 소비 아이템은"
 description: "1. 이전 스크립트 전체 신규 파일로 이전 스크립트가 없습니다. 생성 커밋: 6e5f262 파일: Assets/02_Scripts/Define/InventoryItemPlacementPolicy.cs 2. 변경 설명 아이템 종류별 배치 규칙을 한곳에 모은 공통 정책입니다. 소비 아이템은"
 published: true

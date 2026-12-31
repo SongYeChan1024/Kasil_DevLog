@@ -1,8 +1,8 @@
 ---
-title: "2026-02-10_Elice 수업"
+title: "260210_ 학습노트_셰이더·머티리얼·텍스처와 URP"
 date: 2026-02-10 12:00:00 +0900
-categories: ["수업 노트", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["수업 노트","Unity","학습 기록","Elice","Unity 그래픽스"]
+tags: ["Notion 이전","Unity","Unity 그래픽스","셰이더","머티리얼","텍스처","URP","후처리","Elice"]
 excerpt: "셰이더·머티리얼·텍스처의 관계와 렌더링 파이프라인, URP 및 포스트 프로세싱의 기초를 정리했다."
 description: "셰이더·머티리얼·텍스처의 관계와 렌더링 파이프라인, URP 및 포스트 프로세싱의 기초를 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
 title: "2026-07-21_EnemyStatus_script_compare"
 date: 2026-07-21 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: 0bd90d1 파일: Assets/02_Scripts/System/Enemy/EnemyStatus.cs cs using System; using UnityEngine; public class EnemyStatus : MonoBehaviour, IEffec"
 description: "1. 이전 스크립트 전체 기준: 0bd90d1 파일: Assets/02_Scripts/System/Enemy/EnemyStatus.cs cs using System; using UnityEngine; public class EnemyStatus : MonoBehaviour, IEffec"
 published: true

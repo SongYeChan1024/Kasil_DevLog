@@ -1,8 +1,8 @@
 ---
-title: "2026.04.20"
+title: "260430_ 학습노트_Unity VR 개발 환경·OpenXR·6DoF"
 date: 2026-04-30 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity XR"]
+tags: ["Notion 이전","Unity","Unity XR","OpenXR","XRI","Tracking","Rendering","Interaction","6DoF","Elice"]
 excerpt: "Unity VR 개발 환경의 설치와 OpenXR·XR Interaction Toolkit 설정, 가상 현실의 핵심 요소를 학습했다."
 description: "Unity VR 개발 환경의 설치와 OpenXR·XR Interaction Toolkit 설정, 가상 현실의 핵심 요소를 학습했다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "2026-05-22 개발 메모"
+title: "260522_ 학습노트_Photon 상태 동기화·경쟁 조건·킬 카운터"
 date: 2026-05-22 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","학습 기록","Elice","Unity 네트워크","Unity UI","Unity"]
+tags: ["Notion 이전","학습 기록","Unity 네트워크","Unity UI","Custom Properties","경쟁 조건","Kill Counter","Elice","Unity"]
 excerpt: "Photon 멀티플레이의 상태 동기화·경쟁 조건·재접속·위치 끊김 문제와 킬 카운터 UI 구현을 정리했다."
 description: "Photon 멀티플레이의 상태 동기화·경쟁 조건·재접속·위치 끊김 문제와 킬 카운터 UI 구현을 정리했다."
 published: true

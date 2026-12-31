@@ -1,8 +1,8 @@
 ---
-title: "2026-02-23_엘리스 수업 메모"
+title: "260223_ 학습노트_재장전 애니메이션과 Animator 레이어"
 date: 2026-02-23 12:00:00 +0900
-categories: ["수업 노트", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["수업 노트","CSharp","학습 기록","Elice","Unity 애니메이션","C#","Unity"]
+tags: ["Notion 이전","CSharp","Unity 애니메이션","Animator","Layer","Weight","회전","Elice","C#","Unity"]
 excerpt: "적 캐릭터의 재장전 애니메이션과 Animator 레이어·가중치, 회전 표현을 정리했다."
 description: "적 캐릭터의 재장전 애니메이션과 Animator 레이어·가중치, 회전 표현을 정리했다."
 published: true

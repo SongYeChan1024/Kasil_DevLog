@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 거의 투명한 빨강이 꽃잎을 덮고 있었음"
+title: "261215_일일개발일지_PaintFlow 거의 투명한 빨강이 꽃잎을 덮고 있었음"
 date: 2026-12-15 21:10:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 슬라임, 알파값, 퍼즐]

@@ -1,8 +1,8 @@
 ---
 title: "프로젝트_로드맵"
 date: 2026-06-15 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "루시드 다이버의 초기 기획과 프로토타입 검증부터 최종 발표 빌드까지 단계별 마일스톤과 역할을 정리했다."
 description: "루시드 다이버의 초기 기획과 프로토타입 검증부터 최종 발표 빌드까지 단계별 마일스톤과 역할을 정리했다."
 published: true

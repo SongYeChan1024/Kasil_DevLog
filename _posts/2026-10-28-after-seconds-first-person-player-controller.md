@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 플레이어 이동과 1인칭 시야 회전"
+title: "261028_일일개발일지_After Seconds 플레이어 이동과 1인칭 시야 회전"
 date: 2026-10-28 17:31:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, CSharp, InputSystem, Cinemachine, CharacterController, 의사코드]
+tags: ["Unity","CSharp","InputSystem","Cinemachine","CharacterController","의사코드","After Seconds"]
 description: "Player Input의 Unity Events를 Presenter와 연결하고, CharacterController 이동과 1인칭 시야 회전을 분리해 구현한 기록."
 ---
 

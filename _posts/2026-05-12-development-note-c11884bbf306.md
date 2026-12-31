@@ -1,8 +1,8 @@
 ---
-title: "2026-05-12 개발 메모"
+title: "260512_ 학습노트_ThunderBolt 전투 씬·Photon PUN2"
 date: 2026-05-12 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","학습 기록","ThunderBolt","Elice","Unity 네트워크","Unity"]
+tags: ["Notion 이전","학습 기록","ThunderBolt","Unity 네트워크","Photon PUN2","동기화","전투 씬","Elice","Unity"]
 excerpt: "ThunderBolt 실습을 위한 Photon 설정과 네트워크 통신·동기화 옵션을 정리했다."
 description: "ThunderBolt 실습을 위한 Photon 설정과 네트워크 통신·동기화 옵션을 정리했다."
 published: true

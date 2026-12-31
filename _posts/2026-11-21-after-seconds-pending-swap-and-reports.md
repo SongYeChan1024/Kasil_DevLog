@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 대기한 교환의 순서와 실패한 층 이동 보수"
+title: "261121_일일개발일지_After Seconds 대기한 교환의 순서와 실패한 층 이동 보수"
 date: 2026-11-21 00:35:01 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, AfterSeconds, 위치교환, 층전환, CCTV, 회귀검사]
+tags: ["Unity","After Seconds","위치교환","층전환","CCTV","회귀검사"]
 description: "공간 대기 뒤 교환 예약 순서, 승강기 실패 복귀 시 예약 유실, 오래된 CCTV 보고의 배정 문제를 보수함. 독립 검사 40개와 실제 Unity 검사 18개의 범위를 나눠 기록함."
 toc: true
 ---

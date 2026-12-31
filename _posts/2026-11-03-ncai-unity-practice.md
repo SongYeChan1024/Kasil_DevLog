@@ -1,8 +1,8 @@
 ---
-title: "261103_NCAI_Unity_실습"
+title: "261103_ 수업노트_Invector Rigidbody 이동과 로코모션"
 date: 2026-11-03 10:07:00 +0900
-categories: [데일리로그, Unity]
-tags: [Unity, CSharp, Invector, 로코모션, Rigidbody, Animator, 점프, Skybox, UVC, Shader, AfterSeconds, UV, 환경제작]
+categories: ["수업 노트","After Seconds","Unity","학습 기록","NCAI","Unity 입력·이동","Unity 애니메이션","Unity 물리·충돌"]
+tags: ["Unity","CSharp","Invector","로코모션","Rigidbody","Animator","점프","Skybox","UVC","Shader","After Seconds","UV","환경제작","Unity 입력·이동","Unity 애니메이션","Unity 물리·충돌","Locomotion","NCAI"]
 pin: false
 toc: true
 ---

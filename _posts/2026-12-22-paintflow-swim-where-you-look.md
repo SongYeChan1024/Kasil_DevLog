@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 물속에서 W를 누른 채 고개를 들면"
+title: "261222_일일개발일지_PaintFlow 물속에서 W를 누른 채 고개를 들면"
 date: 2026-12-22 18:27:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 워터파크, 수영, 카메라]

@@ -1,8 +1,8 @@
 ---
 title: "2026-03-19_팀 모으미_Project Mosaic 진행"
 date: 2026-03-19 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "장비 지원 요청과 AI 강의 진행 상황을 공유한 모으미 팀의 회의 기록이다."
 description: "장비 지원 요청과 AI 강의 진행 상황을 공유한 모으미 팀의 회의 기록이다."
 published: true

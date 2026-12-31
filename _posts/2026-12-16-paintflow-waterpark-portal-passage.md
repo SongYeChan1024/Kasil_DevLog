@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 물막을 지나가면 바로 입장"
+title: "261216_일일개발일지_PaintFlow 물막을 지나가면 바로 입장"
 date: 2026-12-16 23:10:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 워터파크, 포털]

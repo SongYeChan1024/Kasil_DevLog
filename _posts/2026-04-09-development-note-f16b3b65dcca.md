@@ -1,8 +1,8 @@
 ---
 title: "시나리오 리뉴얼 EP-4"
 date: 2026-04-09 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "빛·색·소리의 기억이 뒤섞이는 마지막 에피소드의 퍼즐·자아 통합·엔딩 대사 방향을 정리했다."
 description: "빛·색·소리의 기억이 뒤섞이는 마지막 에피소드의 퍼즐·자아 통합·엔딩 대사 방향을 정리했다."
 published: true

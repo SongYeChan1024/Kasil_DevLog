@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 실험실처럼 보이게 만드는 작은 디테일"
+title: "261107_ 데일리로그_실험실처럼 보이게 만드는 작은 디테일"
 date: 2026-11-07 04:30:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 환경제작, 모델링, 재질, 조명]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","환경제작","모델링","재질","조명"]
 description: "실험동 프랍을 채우고 다듬으면서 형태의 역할, 얇은 라벨, 구조의 접합부와 실제 광원을 다시 확인한 기록."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
 title: "03_P0_일정표"
 date: 2026-06-19 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "P0 개발을 위한 전체·주별·일별 일정표와 팀별 작업을 정리한 검수 전 초안이다."
 description: "P0 개발을 위한 전체·주별·일별 일정표와 팀별 작업을 정리한 검수 전 초안이다."
 published: true

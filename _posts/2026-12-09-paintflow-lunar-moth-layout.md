@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 달나방 도안을 옮긴 뒤 같은 곳으로 물감이 흐르는지 확인함"
+title: "261209_일일개발일지_PaintFlow 달나방 도안을 옮긴 뒤 같은 곳으로 물감이 흐르는지 확인함"
 date: 2026-12-09 17:35:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 유체, 퍼즐]

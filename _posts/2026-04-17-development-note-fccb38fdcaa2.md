@@ -1,8 +1,8 @@
 ---
 title: "오늘 이후 할일"
 date: 2026-04-17 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "팀원별 빌드·AI·이펙트·사운드 작업 상황을 공유하고 추가 확인이 필요한 항목을 정리했다."
 description: "팀원별 빌드·AI·이펙트·사운드 작업 상황을 공유하고 추가 확인이 필요한 항목을 정리했다."
 published: true

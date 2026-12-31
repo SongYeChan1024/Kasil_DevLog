@@ -1,8 +1,8 @@
 ---
 title: "2026-07-21_InventorySlotUI_script_compare"
 date: 2026-07-21 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: 2a81ecc 파일: Assets/02_Scripts/UI/Game/InventorySlotUI.cs cs /// /// 아이템 슬롯 하나의 역할을 수행합니다 /// 인벤토리 슬롯 1칸의 표시와 입력을 담당한다. /// 인벤토리 슬롯끼리의 위치 교환, 체"
 description: "1. 이전 스크립트 전체 기준: 2a81ecc 파일: Assets/02_Scripts/UI/Game/InventorySlotUI.cs cs /// /// 아이템 슬롯 하나의 역할을 수행합니다 /// 인벤토리 슬롯 1칸의 표시와 입력을 담당한다. /// 인벤토리 슬롯끼리의 위치 교환, 체"
 published: true

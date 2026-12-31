@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 식판으로 경비와 자리 바꾸고 B4 계단 오르기"
+title: "261118_일일개발일지_After Seconds 식판으로 경비와 자리 바꾸고 B4 계단 오르기"
 date: 2026-11-18 17:52:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, AfterSeconds, CharacterController, 경비AI, 위치교환, 씬전환, LOD, VARCO]
+tags: ["Unity","After Seconds","CharacterController","경비AI","위치교환","씬전환","LOD","VARCO"]
 description: "B5 식판 명중부터 3초 뒤 교환, 경비의 식별·수색, B4 인계까지 연결함. 박자별 카메라 흔들림과 Windows 빌드의 층 전환 시간을 확인함."
 toc: true
 ---

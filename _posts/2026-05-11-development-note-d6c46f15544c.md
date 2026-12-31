@@ -1,8 +1,8 @@
 ---
-title: "2026-05-11 개발 메모"
+title: "260511_ 학습노트_XR Grab·양손 잡기·Activate·UI"
 date: 2026-05-11 12:00:00 +0900
-categories: ["개발 메모", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["개발 메모","CSharp","학습 기록","Elice","Unity XR","Unity UI","C#","Unity"]
+tags: ["Notion 이전","CSharp","Unity XR","Unity UI","Attach Transform","Dynamic Attach","Grab","Activate","Elice","C#","Unity"]
 excerpt: "XR Grab Interactable의 Attach Transform과 Dynamic Attach를 비교하고, 양손 총기 조작과 발사 입력을 정리했다."
 description: "XR Grab Interactable의 Attach Transform과 Dynamic Attach를 비교하고, 양손 총기 조작과 발사 입력을 정리했다."
 published: true

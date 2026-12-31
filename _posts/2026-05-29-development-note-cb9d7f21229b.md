@@ -1,8 +1,8 @@
 ---
-title: "2026-05-29 개발 메모"
+title: "260529_ 학습노트_Firebase 요금제·Unity 연동·비동기 처리"
 date: 2026-05-29 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity 데이터·서버"]
+tags: ["Notion 이전","Unity","Unity 데이터·서버","Firebase","Realtime Database","비동기","메인 스레드","Elice"]
 excerpt: "Firebase와 Unity의 연동 방법, 요금제 및 비동기 결과를 메인 스레드에서 처리하는 방식을 정리했다."
 description: "Firebase와 Unity의 연동 방법, 요금제 및 비동기 결과를 메인 스레드에서 처리하는 방식을 정리했다."
 published: true

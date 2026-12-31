@@ -1,8 +1,8 @@
 ---
-title: "데일리 로그 — ERGOSQUARE 상호작용 안내와 전투 샌드박스 구축"
+title: "260819_ 데일리로그_ERGOSQUARE 상호작용 안내와 전투 샌드박스 구축"
 date: 2026-08-19 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "Unity"]
+categories: ["데일리로그","ERGOSQUARE: ARCHITECT"]
+tags: ["Notion 이전","Unity","ERGOSQUARE: ARCHITECT"]
 excerpt: "상호작용 대상을 알아보고 G로 실행하는 공통 흐름과 빗자루 스킬의 피해·경직·넉백을 반복 검증할 수 있는 전투 표적을 연결했다."
 description: "상호작용 대상을 알아보고 G로 실행하는 공통 흐름과 빗자루 스킬의 피해·경직·넉백을 반복 검증할 수 있는 전투 표적을 연결했다."
 published: true

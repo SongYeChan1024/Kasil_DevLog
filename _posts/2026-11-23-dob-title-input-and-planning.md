@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 타이틀에서 첫 영업까지 연결 확인"
+title: "261123_일일개발일지_Project DOB 타이틀에서 첫 영업까지 연결 확인"
 date: 2026-11-23 17:41:00 +0900
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Unity, Project DOB, Input System, 씬 전환, Git, 팀 프로젝트]

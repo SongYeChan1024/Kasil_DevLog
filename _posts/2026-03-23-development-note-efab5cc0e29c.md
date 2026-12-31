@@ -1,8 +1,8 @@
 ---
 title: "AI 등장인물 대사 생성 규칙표"
 date: 2026-03-23 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "성격 키워드를 수치화하고 실패·정체 상황에 맞춰 AI NPC의 힌트와 격려 대사를 조정하는 규칙표다."
 description: "성격 키워드를 수치화하고 실패·정체 상황에 맞춰 AI NPC의 힌트와 격려 대사를 조정하는 규칙표다."
 published: true

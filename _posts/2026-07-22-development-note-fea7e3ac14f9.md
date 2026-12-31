@@ -1,8 +1,8 @@
 ---
 title: "2026-07-22_LocalInputReader_script_compare"
 date: 2026-07-22 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: b88e064 파일: Assets/02_Scripts/System/Player/LocalInputReader.cs cs /// /// 로컬 입력을 읽어서 글로벌 이벤트 버스에 전달하는 역할을 하는 클래스 /// 'Player input'에 등록되는 모든 "
 description: "1. 이전 스크립트 전체 기준: b88e064 파일: Assets/02_Scripts/System/Player/LocalInputReader.cs cs /// /// 로컬 입력을 읽어서 글로벌 이벤트 버스에 전달하는 역할을 하는 클래스 /// 'Player input'에 등록되는 모든 "
 published: true

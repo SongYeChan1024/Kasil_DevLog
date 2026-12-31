@@ -1,8 +1,8 @@
 ---
-title: "전체 스크럼 회의"
+title: "260410_ 학습노트_취업 준비·AI 도구·프로젝트 발표 상담"
 date: 2026-04-10 12:00:00 +0900
-categories: ["회의 기록", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["회의 기록","CSharp","학습 기록","Elice","취업·포트폴리오","프로젝트 관리","C#"]
+tags: ["Notion 이전","CSharp","취업·포트폴리오","프로젝트 관리","취업","AI 도구","협업","Elice","C#"]
 excerpt: "AI 시대의 취업 준비와 실무 경험, 프로젝트 발표 및 Git 충돌 대응에 관한 피드백을 정리했다."
 description: "AI 시대의 취업 준비와 실무 경험, 프로젝트 발표 및 Git 충돌 대응에 관한 피드백을 정리했다."
 published: true

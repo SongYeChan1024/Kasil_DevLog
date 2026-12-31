@@ -1,8 +1,8 @@
 ---
 title: "2026-07-20_InventoryPresenter_script_compare"
 date: 2026-07-20 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: 2f085c3^ 파일: Assets/02_Scripts/Presenter/InventoryPresenter.cs cs /// /// 아이템과 인벤토리에 관한 상호작용을 중재하는 Presenter. /// 아이템 습득, 인벤토리 UI 열기/닫기, 체스트 U"
 description: "1. 이전 스크립트 전체 기준: 2f085c3^ 파일: Assets/02_Scripts/Presenter/InventoryPresenter.cs cs /// /// 아이템과 인벤토리에 관한 상호작용을 중재하는 Presenter. /// 아이템 습득, 인벤토리 UI 열기/닫기, 체스트 U"
 published: true

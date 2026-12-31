@@ -1,8 +1,8 @@
 ---
-title: "숙제"
+title: "260219_ 학습노트_구형 오브젝트의 재질·텍스처 과제"
 date: 2026-02-19 12:00:00 +0900
-categories: ["참고 자료", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["참고 자료","학습 기록","Elice","Unity 그래픽스","Unity"]
+tags: ["Notion 이전","학습 기록","Unity 그래픽스","Material","Texture","첨부 스크린샷","Elice","Unity"]
 excerpt: "첨부 자료"
 description: "첨부 자료"
 published: true

@@ -1,8 +1,8 @@
 ---
 title: "2026-07-21_ItemBox_script_compare"
 date: 2026-07-21 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "1. 이전 스크립트 전체 기준: 0bd90d1 파일: Assets/02_Scripts/System/ItemBox.cs cs using System.Collections.Generic; using UnityEngine; /// /// 플레이어가 상호작용할 수 있는 아이템 상자 클래스입니다"
 description: "1. 이전 스크립트 전체 기준: 0bd90d1 파일: Assets/02_Scripts/System/ItemBox.cs cs using System.Collections.Generic; using UnityEngine; /// /// 플레이어가 상호작용할 수 있는 아이템 상자 클래스입니다"
 published: true

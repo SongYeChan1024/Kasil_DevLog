@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 데모 엔딩 기준과 귀환 루프 검수"
+title: "261124_일일개발일지_Project DOB 데모 엔딩 기준과 귀환 루프 검수"
 date: 2026-11-24 18:08:00 +0900
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Unity, Project DOB, 기획, 손님 대사, 호감, 입소문, Git, 팀 프로젝트]

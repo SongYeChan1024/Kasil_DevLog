@@ -1,8 +1,8 @@
 ---
 title: "2026-06-08 개발 메모"
 date: 2026-06-08 12:00:00 +0900
-categories: ["개발 메모", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["개발 메모","Pet Bloom Garden","CSharp","C#"]
+tags: ["Notion 이전","CSharp","Pet Bloom Garden","C#"]
 excerpt: "Pet Bloom Garden의 1주일 프로토타입 범위와 구조를 설계하고, 펫 선택·상호작용·포토존의 구현 순서를 정리했다."
 description: "Pet Bloom Garden의 1주일 프로토타입 범위와 구조를 설계하고, 펫 선택·상호작용·포토존의 구현 순서를 정리했다."
 published: true

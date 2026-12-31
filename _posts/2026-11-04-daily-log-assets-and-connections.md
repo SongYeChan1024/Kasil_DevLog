@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 에셋을 쓴 것과 공간을 완성한 것"
+title: "261104_ 데일리로그_에셋을 쓴 것과 공간을 완성한 것"
 date: 2026-11-04 00:31:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 환경제작, 작업기록]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","환경제작","작업기록"]
 description: "이전 에셋 배치 상태를 다시 보며, 부품 사용 여부와 연결 상태의 차이를 정리한 메모."
 toc: true
 ---

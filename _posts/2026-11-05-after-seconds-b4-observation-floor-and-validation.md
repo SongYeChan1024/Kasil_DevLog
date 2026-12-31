@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B5 재검수와 B4 관찰층 제작"
+title: "261105_일일개발일지_After Seconds B5 재검수와 B4 관찰층 제작"
 date: 2026-11-05 23:59:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 레벨디자인, 환경제작, CharacterController, 조명, 모델검수]
+tags: ["Unity","Blender","레벨디자인","환경제작","CharacterController","조명","모델검수","After Seconds"]
 description: "B5의 보수 상태를 재확인하고 B4 관찰층을 별도 씬으로 제작함. 통로·계단·실제 입력 검사와 남은 층간 연결을 정리한 기록."
 toc: true
 ---

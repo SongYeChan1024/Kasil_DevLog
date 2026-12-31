@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 같은 코드를 세 번 읽으며 기본기를 쌓다"
+title: "261028_ 데일리로그_같은 코드를 세 번 읽으며 기본기를 쌓다"
 date: 2026-10-28 17:30:00 +0900
-categories: [데일리로그]
-tags: [Unity, CSharp, 의사코드, 학습기록, Notion, GitHubPages]
+categories: ["데일리로그","After Seconds"]
+tags: ["Unity","CSharp","의사코드","학습기록","Notion","GitHubPages","After Seconds"]
 ---
 
 오늘은 After Seconds의 플레이어 이동과 1인칭 카메라를 연결했다. 직접 움직이고 마우스로 시점을 돌리는 것까지 확인하니, 앞으로 게임 기능을 붙여 나갈 출발점이 생겼다.

@@ -1,8 +1,8 @@
 ---
-title: "제페토 월드 개발 기초: Build it과 Unity"
+title: "260601_ 학습노트_제페토 Build it·Unity 월드 개발"
 date: 2026-06-01 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","메타버스"]
+tags: ["Notion 이전","Unity","메타버스","ZEPETO","Build it","World SDK","Elice"]
 excerpt: "제페토 Build it과 Unity의 개발 환경을 구성하고, 월드 제작과 캐릭터 테스트의 기본 흐름을 학습했다."
 description: "제페토 Build it과 Unity의 개발 환경을 구성하고, 월드 제작과 캐릭터 테스트의 기본 흐름을 학습했다."
 published: true

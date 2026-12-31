@@ -1,8 +1,8 @@
 ---
-title: "2026-05-27 개발 메모"
+title: "260527_ 학습노트_Photon Chat·한글 TextMeshPro·킬 카운트"
 date: 2026-05-27 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity 네트워크","Unity UI"]
+tags: ["Notion 이전","Unity","Unity 네트워크","Unity UI","Photon Chat","TextMeshPro","SDF","Elice"]
 excerpt: "Photon Chat을 활용한 실시간 채팅 UI 구현과 TextMeshPro 한글 폰트 설정을 정리했다."
 description: "Photon Chat을 활용한 실시간 채팅 UI 구현과 TextMeshPro 한글 폰트 설정을 정리했다."
 published: true

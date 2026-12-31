@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 돌아서 걸었는데 물감은 지름길로 갔음"
+title: "261223_일일개발일지_PaintFlow 돌아서 걸었는데 물감은 지름길로 갔음"
 date: 2026-12-23 11:23:26 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 워터파크, 물감, 혼색]

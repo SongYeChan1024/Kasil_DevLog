@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 연구소의 방마다 역할이 있어야 하는 이유"
+title: "261106_ 데일리로그_연구소의 방마다 역할이 있어야 하는 이유"
 date: 2026-11-06 18:00:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, 레벨디자인, 환경제작, Unity, Blender, 작업기록]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","레벨디자인","환경제작","Unity","Blender","작업기록"]
 description: "반복되는 벽과 상자를 고치다가 연구소 전체의 공간 역할과 원형 공동 구조까지 다시 정리한 하루."
 toc: true
 ---

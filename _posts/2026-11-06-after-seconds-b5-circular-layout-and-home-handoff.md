@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B5 원형 공동 확장과 전체 통행 검수"
+title: "261106_일일개발일지_After Seconds B5 원형 공동 확장과 전체 통행 검수"
 date: 2026-11-06 18:01:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, VARCO, 레벨디자인, 환경제작, 모델검수, CharacterController]
+tags: ["Unity","Blender","VARCO","레벨디자인","환경제작","모델검수","CharacterController","After Seconds"]
 description: "문·프랍·터널 마감 작업에서 원형 공동 설계로 확장함. 최종 B5의 12공동·3코어·19복도 구현과 검수, 남은 아트 작업을 기록함."
 toc: true
 ---

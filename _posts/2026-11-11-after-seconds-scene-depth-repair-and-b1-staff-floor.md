@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 전층 깊이 충돌 보수와 B1 직원 구역 제작"
+title: "261111_일일개발일지_After Seconds 전층 깊이 충돌 보수와 B1 직원 구역 제작"
 date: 2026-11-11 17:40:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 레벨디자인, 환경제작, 메시, Z-fighting, LOD]
+tags: ["Unity","Blender","레벨디자인","환경제작","메시","Z-fighting","LOD","After Seconds"]
 description: "전층 깊이 충돌과 B2 프랍을 보수하고 B1 연구 데이터·직원 생활 구역을 제작함. 통행 검수 결과와 전체 실내 구획 재설계 과제를 함께 정리함."
 toc: true
 ---

@@ -1,8 +1,8 @@
 ---
 title: "03-20 오전 전체 스크럼 대비 관련 회의 및 정리"
 date: 2026-03-20 12:00:00 +0900
-categories: ["회의 기록", "Blender"]
-tags: ["Notion 이전", "Blender"]
+categories: ["회의 기록","mos.A.I.c","Blender"]
+tags: ["Notion 이전","Blender","mos.A.I.c"]
 excerpt: "스테이지 사운드·공간 퍼즐·UI 퍼즐의 작업 상황과 기획서 공유 및 에셋 출처 정리를 논의했다."
 description: "스테이지 사운드·공간 퍼즐·UI 퍼즐의 작업 상황과 기획서 공유 및 에셋 출처 정리를 논의했다."
 published: true

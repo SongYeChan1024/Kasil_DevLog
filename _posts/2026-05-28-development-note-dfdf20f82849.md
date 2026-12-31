@@ -1,8 +1,8 @@
 ---
-title: "2026-05-28 개발 메모"
+title: "260528_ 학습노트_Canvas Scaler·반응형 UI·Firebase 연동"
 date: 2026-05-28 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity UI","Unity 데이터·서버"]
+tags: ["Notion 이전","Unity","Unity UI","Unity 데이터·서버","CanvasScaler","Firebase","스레드","Elice"]
 excerpt: "Canvas Scaler와 반응형 UI 설정을 학습하고, Firebase 연동에 필요한 패키지와 스레드 처리 개념을 정리했다."
 description: "Canvas Scaler와 반응형 UI 설정을 학습하고, Firebase 연동에 필요한 패키지와 스레드 처리 개념을 정리했다."
 published: true

@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 슬라임이 골대에 걸치면 골일까?"
+title: "261223_일일개발일지_PaintFlow 슬라임이 골대에 걸치면 골일까?"
 date: 2026-12-23 17:34:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 아케이드, 슬라임, 충돌판정]

@@ -1,8 +1,8 @@
 ---
-title: "전체 회고록"
+title: "260505_ 데일리로그_mos.A.I.c EP.3 퍼즐·사운드와 협업 전체 회고"
 date: 2026-05-05 12:00:00 +0900
-categories: ["데일리로그"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["데일리로그","mos.A.I.c"]
+tags: ["Notion 이전","CSharp","mos.A.I.c"]
 excerpt: "mos.A.I.c 프로젝트의 EP.3 퍼즐과 사운드 시스템 개발을 돌아보고, 협업·문제 해결 과정과 다음 프로젝트의 개선점을 정리했다."
 description: "mos.A.I.c 프로젝트의 EP.3 퍼즐과 사운드 시스템 개발을 돌아보고, 협업·문제 해결 과정과 다음 프로젝트의 개선점을 정리했다."
 published: true

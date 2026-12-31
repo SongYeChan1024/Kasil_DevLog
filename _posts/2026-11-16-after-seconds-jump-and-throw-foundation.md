@@ -1,9 +1,9 @@
 ---
-title: "[After Seconds] 일일개발일지 — 점프와 투척의 첫 연결"
+title: "261116_일일개발일지_After Seconds 점프와 투척의 첫 연결"
 date: 2026-11-16 17:59:00 +0900
 last_modified_at: 2026-11-17 13:23:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, CSharp, CharacterController, InputSystem, 점프, 투척, ScriptableObject]
+tags: ["Unity","CSharp","CharacterController","InputSystem","점프","투척","ScriptableObject","After Seconds"]
 description: "바닥 점프·가감속과 1층 지붕 충돌체를 보강함. 투척 자세와 취소 규칙을 정하고 시험용 공, 명중 알림, 궤적·확대의 기반을 연결함."
 toc: true
 ---

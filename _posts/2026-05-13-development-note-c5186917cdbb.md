@@ -1,8 +1,8 @@
 ---
-title: "2026-05-13 개발 메모"
+title: "260513_ 학습노트_메타버스 개론·포탑 조준·오브젝트 풀링"
 date: 2026-05-13 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","학습 기록","Elice","메타버스","Unity 게임플레이","Unity 최적화","Unity"]
+tags: ["Notion 이전","학습 기록","메타버스","Unity 게임플레이","Unity 최적화","포탑","Object Pooling","Elice","Unity"]
 excerpt: "메타버스의 개념과 현실·가상 연결 방식을 학습하고, 탱크 포탑의 조준 및 오브젝트 풀링 실습을 정리했다."
 description: "메타버스의 개념과 현실·가상 연결 방식을 학습하고, 탱크 포탑의 조준 및 오브젝트 풀링 실습을 정리했다."
 published: true

@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 이 공간을 쓰는 사람이라면 어떻게 움직일까"
+title: "261108_ 데일리로그_이 공간을 쓰는 사람이라면 어떻게 움직일까"
 date: 2026-11-08 05:00:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, Unity, Blender, 환경제작, 레벨디자인, 모델링, 안내선]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","Unity","Blender","환경제작","레벨디자인","모델링","안내선"]
 description: "B5의 다른 돔을 만들면서 방의 용도, 장비 사용 순서와 바닥 안내선의 범위를 다시 정리한 기록."
 toc: true
 ---

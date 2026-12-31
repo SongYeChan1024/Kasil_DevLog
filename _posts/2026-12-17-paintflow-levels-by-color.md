@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 맵을 색의 물성으로 다시 나눔"
+title: "261217_일일개발일지_PaintFlow 맵을 색의 물성으로 다시 나눔"
 date: 2026-12-17 19:10:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, 레벨디자인, 기획]

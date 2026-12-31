@@ -1,8 +1,8 @@
 ---
-title: "2026-05-08 개발 메모"
+title: "260508_ 학습노트_XR 손 애니메이션·입력·로코모션"
 date: 2026-05-08 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity XR","Unity 입력·이동","Unity 애니메이션"]
+tags: ["Notion 이전","Unity","Unity XR","Unity 입력·이동","Unity 애니메이션","Grip","Pinch","Locomotion","Input System","Elice"]
 excerpt: "VR 손 애니메이션의 Grip·Pinch 입력과 이동·회전·텔레포트 등 로코모션 시스템 구현을 정리했다."
 description: "VR 손 애니메이션의 Grip·Pinch 입력과 이동·회전·텔레포트 등 로코모션 시스템 구현을 정리했다."
 published: true

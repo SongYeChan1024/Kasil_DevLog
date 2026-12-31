@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — 실험동 프랍·출입구·조명 마감"
+title: "261107_일일개발일지_After Seconds 실험동 프랍·출입구·조명 마감"
 date: 2026-11-07 04:31:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 레벨디자인, 환경제작, 모델링, PBR, 조명, 모델검수]
+tags: ["Unity","Blender","레벨디자인","환경제작","모델링","PBR","조명","모델검수","After Seconds"]
 description: "B5 실험동의 외곽 30작업대, 프랍 37종, 곡선 출입문 3세트와 벽 타일·조명 보수 및 검수 결과를 정리함."
 toc: true
 ---

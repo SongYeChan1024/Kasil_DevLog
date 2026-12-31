@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 등 뒤의 경비를 어떻게 알아차릴까?"
+title: "261120_ 데일리로그_등 뒤의 경비를 어떻게 알아차릴까?"
 date: 2026-11-20 17:40:00 +0900
-categories: [데일리로그]
-tags: [AfterSeconds, 잠입, 경비AI, HUD, 플레이테스트]
+categories: ["데일리로그","After Seconds"]
+tags: ["After Seconds","잠입","경비AI","HUD","플레이테스트"]
 description: "시야 콘을 끄고 등을 돌려 봄. 들키기 직전에는 어느 쪽이 위험한지, 벽 뒤에 숨은 다음에는 얼마나 더 기다려야 하는지가 궁금했음."
 toc: true
 ---

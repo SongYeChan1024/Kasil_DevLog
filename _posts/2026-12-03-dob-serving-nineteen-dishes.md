@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 손님 앞에 놓이는 음식 19종을 연결함"
+title: "261203_일일개발일지_Project DOB 손님 앞에 놓이는 음식 19종을 연결함"
 date: "2026-12-03"
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, Unity, 프리팹, 서빙]

@@ -1,7 +1,7 @@
 ---
-title: "빨간 물감통을 어디에 놓을까"
+title: "261218_ 데일리로그_빨간 물감통을 어디에 놓을까"
 date: 2026-12-18 17:39:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 레벨디자인, 퍼즐]
 ---
 

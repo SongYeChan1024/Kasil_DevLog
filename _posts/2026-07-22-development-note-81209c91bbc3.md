@@ -1,8 +1,8 @@
 ---
 title: "DEBUG-CD-004"
 date: 2026-07-22 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "DEBUG-CD-004 Addressable Group 누락으로 인한 아이템 출력 불가 문제 1. 기본 정보 | 항목 | 내용 | | --- | --- | | 디버깅 ID | DEBUG-CD-004 | | 관련 버그 | | | 이슈명 | Addressable Group 누락으로 인한 아"
 description: "DEBUG-CD-004 Addressable Group 누락으로 인한 아이템 출력 불가 문제 1. 기본 정보 | 항목 | 내용 | | --- | --- | | 디버깅 ID | DEBUG-CD-004 | | 관련 버그 | | | 이슈명 | Addressable Group 누락으로 인한 아"
 published: true

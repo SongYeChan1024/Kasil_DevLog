@@ -1,8 +1,8 @@
 ---
 title: "2026-06-25_script_full_compare"
 date: 2026-06-25 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "상자·인벤토리·UI의 슬롯 이동 구조를 비교하기 위해 이전 버전과 작업 트리의 전체 스크립트를 함께 보관한 기록이다."
 description: "상자·인벤토리·UI의 슬롯 이동 구조를 비교하기 위해 이전 버전과 작업 트리의 전체 스크립트를 함께 보관한 기록이다."
 published: true

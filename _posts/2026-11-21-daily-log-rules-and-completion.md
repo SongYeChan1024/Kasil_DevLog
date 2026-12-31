@@ -1,8 +1,8 @@
 ---
-title: "[데일리 로그] 맡길 일과 끝났다고 말할 기준을 나눔"
+title: "261121_ 데일리로그_맡길 일과 끝났다고 말할 기준을 나눔"
 date: 2026-11-21 00:35:00 +0900
-categories: [데일리로그]
-tags: [개발기록, 에이전트, 작업지침, Git, AfterSeconds, 검증]
+categories: ["데일리로그","After Seconds"]
+tags: ["개발기록","에이전트","작업지침","Git","After Seconds","검증"]
 description: "개인 에이전트 지침과 팀 협업 규칙의 경계를 다시 잡음. 최신 코드를 받은 뒤 두 세션에 일을 나누고, 코드 검사와 실제 Unity 실행이 확인하는 범위를 구분해 봄."
 toc: true
 ---

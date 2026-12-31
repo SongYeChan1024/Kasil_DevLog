@@ -1,5 +1,5 @@
 ---
-title: "[PaintFlow] 벽을 안 맞고도 옆 발판에 닿으면?"
+title: "261221_일일개발일지_PaintFlow 벽을 안 맞고도 옆 발판에 닿으면?"
 date: 2026-12-21 23:10:00 +0900
 categories: [개발일지, PaintFlow]
 tags: [PaintFlow, Unity, 슬라임, 점프, 레벨디자인]

@@ -1,8 +1,8 @@
 ---
 title: "진엔딩 / 노멀 엔딩 판정 및 AI 대사 생성 규칙"
 date: 2026-03-23 12:00:00 +0900
-categories: ["개발 메모", "학습 기록"]
-tags: ["Notion 이전", "학습 기록"]
+categories: ["개발 메모","mos.A.I.c","학습 기록"]
+tags: ["Notion 이전","학습 기록","mos.A.I.c"]
 excerpt: "기억 재구성 점수와 필수 기억 태그로 엔딩을 판정하고 AI NPC 대사에 결과를 전달하는 규칙을 정리했다."
 description: "기억 재구성 점수와 필수 기억 태그로 엔딩을 판정하고 AI NPC 대사에 결과를 전달하는 규칙을 정리했다."
 published: true

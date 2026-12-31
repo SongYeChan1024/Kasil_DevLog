@@ -1,8 +1,8 @@
 ---
 title: "코드변경사항 기록"
 date: 2026-06-25 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "상자와 인벤토리의 고정 슬롯 구조를 맞추고, 아이템 이동·드래그 앤 드롭 및 드롭 영역 제어 변경을 정리했다."
 description: "상자와 인벤토리의 고정 슬롯 구조를 맞추고, 아이템 이동·드래그 앤 드롭 및 드롭 영역 제어 변경을 정리했다."
 published: true

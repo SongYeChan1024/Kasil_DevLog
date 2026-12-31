@@ -1,8 +1,8 @@
 ---
 title: "오늘 할일"
 date: 2026-03-30 12:00:00 +0900
-categories: ["개발 메모", "게임 기획"]
-tags: ["Notion 이전", "게임 기획"]
+categories: ["개발 메모","mos.A.I.c","게임 기획"]
+tags: ["Notion 이전","게임 기획","mos.A.I.c"]
 excerpt: "에피소드 3의 로비와 3-3 씬을 나눌 기준과 핵심 연출 흐름을 확정하기 위한 작업 계획이다."
 description: "에피소드 3의 로비와 3-3 씬을 나눌 기준과 핵심 연출 흐름을 확정하기 위한 작업 계획이다."
 published: true

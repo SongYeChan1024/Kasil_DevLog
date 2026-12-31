@@ -1,8 +1,8 @@
 ---
 title: "Episode 3 – 에셋 리스트 (1)"
 date: 2026-03-17 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","mos.A.I.c","Unity"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "에피소드 3의 음악 공간을 위한 환경·장식·퍼즐·스토리 오브젝트 후보를 분류했다."
 description: "에피소드 3의 음악 공간을 위한 환경·장식·퍼즐·스토리 오브젝트 후보를 분류했다."
 published: true

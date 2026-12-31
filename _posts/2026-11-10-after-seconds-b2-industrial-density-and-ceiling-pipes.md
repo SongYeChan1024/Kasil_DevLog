@@ -1,8 +1,8 @@
 ---
-title: "[After Seconds] 일일개발일지 — B2 복층 정비 통로와 설비·천장 밀도 보강"
+title: "261110_일일개발일지_After Seconds B2 복층 정비 통로와 설비·천장 밀도 보강"
 date: 2026-11-10 18:01:00 +0900
 categories: [개발일지, After Seconds]
-tags: [Unity, Blender, 레벨디자인, 환경제작, PBR, LOD, CharacterController]
+tags: ["Unity","Blender","레벨디자인","환경제작","PBR","LOD","CharacterController","After Seconds"]
 description: "B2 기계층의 복층 통로, 운영 동선, 콘솔과 사용감, 대형 설비와 천장 배관을 보강하고 이동을 검수한 기록."
 toc: true
 ---

@@ -1,5 +1,5 @@
 ---
-title: "[Project DOB] 일일개발일지 — 손님의 입맛 조합을 방명록 한 줄로 옮김"
+title: "261201_일일개발일지_Project DOB 손님의 입맛 조합을 방명록 한 줄로 옮김"
 date: "2026-12-01"
 categories: [개발일지, Project DOB, 팀 프로젝트]
 tags: [Project DOB, 방명록, 대사]

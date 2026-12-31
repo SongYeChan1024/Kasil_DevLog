@@ -1,8 +1,8 @@
 ---
 title: "2026-03-18_팀 모으미_프로젝트 MosAIc 진행"
 date: 2026-03-18 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","mos.A.I.c","Unity"]
+tags: ["Notion 이전","Unity","mos.A.I.c"]
 excerpt: "에피소드별 맵·연출 작업 상황을 공유하고 음표 이펙트의 페이드와 색상 적용 문제를 정리했다."
 description: "에피소드별 맵·연출 작업 상황을 공유하고 음표 이펙트의 페이드와 색상 적용 문제를 정리했다."
 published: true

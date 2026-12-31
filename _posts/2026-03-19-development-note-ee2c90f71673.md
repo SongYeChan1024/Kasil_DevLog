@@ -1,8 +1,8 @@
 ---
 title: "Ep.3 - 1 악보 퍼즐 기획"
 date: 2026-03-19 12:00:00 +0900
-categories: ["개발 메모", "Blender"]
-tags: ["Notion 이전", "Blender"]
+categories: ["개발 메모","mos.A.I.c","Blender"]
+tags: ["Notion 이전","Blender","mos.A.I.c"]
 excerpt: "에피소드 3-1의 악보 조각 수집 퍼즐에 필요한 목표·진행·판정·완료 연출을 정리한 기획서다."
 description: "에피소드 3-1의 악보 조각 수집 퍼즐에 필요한 목표·진행·판정·완료 연출을 정리한 기획서다."
 published: true

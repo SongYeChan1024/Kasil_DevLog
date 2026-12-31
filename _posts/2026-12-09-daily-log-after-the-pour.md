@@ -1,7 +1,7 @@
 ---
-title: "물감이 멈춘 뒤에도 보게 되는 것"
+title: "261209_ 데일리로그_물감이 멈춘 뒤에도 보게 되는 것"
 date: 2026-12-09 17:36:00 +0900
-categories: [데일리로그]
+categories: ["데일리로그","PaintFlow"]
 tags: [PaintFlow, 유체표현, 게임개발]
 ---
 

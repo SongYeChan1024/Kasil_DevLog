@@ -1,8 +1,8 @@
 ---
 title: "2차 프로젝트-03-16_오전 회의 내용"
 date: 2026-03-16 12:00:00 +0900
-categories: ["회의 기록", "CSharp"]
-tags: ["Notion 이전", "CSharp"]
+categories: ["회의 기록","mos.A.I.c","CSharp","C#"]
+tags: ["Notion 이전","CSharp","mos.A.I.c","C#"]
 excerpt: "Moz.A.I.c의 로비와 스테이지 구조, AI NPC 및 성장 요소를 논의하고 후속 기획 항목을 정리했다."
 description: "Moz.A.I.c의 로비와 스테이지 구조, AI NPC 및 성장 요소를 논의하고 후속 기획 항목을 정리했다."
 published: true

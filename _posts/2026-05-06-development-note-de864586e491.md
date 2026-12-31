@@ -1,8 +1,8 @@
 ---
-title: "26-05-06"
+title: "260506_ 학습노트_XR Origin·컨트롤러·Ray Interactor"
 date: 2026-05-06 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","Unity","학습 기록","Elice","Unity XR"]
+tags: ["Notion 이전","Unity","Unity XR","XR Origin","OpenXR","Ray Interactor","Elice"]
 excerpt: "Unity VR 개발 환경 설정부터 OpenXR, XR Interaction Toolkit, Ray Interactor의 기본 상호작용까지 실습 내용을 정리했다."
 description: "Unity VR 개발 환경 설정부터 OpenXR, XR Interaction Toolkit, Ray Interactor의 기본 상호작용까지 실습 내용을 정리했다."
 published: true

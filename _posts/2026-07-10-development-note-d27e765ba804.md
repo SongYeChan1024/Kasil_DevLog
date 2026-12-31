@@ -1,8 +1,8 @@
 ---
 title: "2026-07-10_wall_collision_debug_script_compare"
 date: 2026-07-10 12:00:00 +0900
-categories: ["개발 메모", "Unity"]
-tags: ["Notion 이전", "Unity"]
+categories: ["개발 메모","침몽도시: 루시드 다이버","Unity"]
+tags: ["Notion 이전","Unity","침몽도시: 루시드 다이버"]
 excerpt: "2026-07-10\\_wall\\_collision\\_debug\\_script\\_compare 1. 문서 개요 이 문서는 2026년 7월 10일 진행한 벽 관통 및 충돌 판정 디버깅 작업을 기준으로, 수정 전 스크립트 전체와 수정 후 스크립트 전체를 비교하기 위해 작성했다. | 기준 | "
 description: "2026-07-10\\_wall\\_collision\\_debug\\_script\\_compare 1. 문서 개요 이 문서는 2026년 7월 10일 진행한 벽 관통 및 충돌 판정 디버깅 작업을 기준으로, 수정 전 스크립트 전체와 수정 후 스크립트 전체를 비교하기 위해 작성했다. | 기준 | "
 published: true
