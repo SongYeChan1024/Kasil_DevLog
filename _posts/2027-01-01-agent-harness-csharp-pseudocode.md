@@ -28,6 +28,7 @@ pin: false
   → Budget Router
   → Coordinate Sessions
   → Execution
+  → 선택적 코드 정리 (조건 충족 시 /simplify)
   → Verify / Review
   → Session Handoff
   → 완료 보고
@@ -36,7 +37,7 @@ pin: false
 누락된 참조 → Context Engineering → 필요한 참조만 확인
 실패 → Debug Reproduce → 승인된 수정만 재시도
 폐기·정리 → 승인된 Cleanup 계획만 1회 적용
-사용량 감사 → 별도 읽기 전용 요청 → 정해진 형식으로 보고
+사용량 감사 → 별도 읽기 전용 요청 → 필요 시 /skill-doctor → 정해진 형식으로 보고
 확정된 이상 → 영향받은 작업을 멈추고 근거를 보고
 ```
 
@@ -246,7 +247,51 @@ CleanupResult RetiredWorkCleanup(AgentRun run) {
 
 실패를 진단하는 함수가 곧바로 코드를 고치거나 구버전을 삭제하도록 하지 않음. 매니저가 승인된 수정 계획을 배정함. 이미 승인받아 소비한 정리 계획을 다시 준비하지 않고, 새 실패 근거가 없으면 진단을 반복하지 않음.
 
-### 7. 검증과 교차 검수
+### 7. 선택적 코드 정리와 검증·교차 검수
+
+#### 실행 직후의 코드 정리 — `/simplify`
+
+실행 자체가 끝난 뒤 검증하기 전에 코드가 더 복잡해졌는지도 확인할 수 있음. Claude Code의 내장 스킬 `/simplify`는 변경된 코드에서 재사용, 단순화, 효율, 추상화 수준을 살펴보고 수정까지 적용함. 현재 [공식 명령어 문서](https://code.claude.com/docs/en/commands)에는 4개의 병렬 검토 에이전트를 사용하는 것으로 명시되어 있음. 버그의 정확성을 확인하는 `/code-review`나 우리 `verify-change`를 대체하는 건 아님.
+
+우리 하네스에서는 불필요한 코드 증가나 중복처럼 확인된 정리 이유가 있을 때만 실행하기로 함. 기존 작업자 수 제한은 최대 2명이고, 내장 스킬의 4개 작업자도 전체 사용량과 동시 실행 수에 포함해야 함. 따라서 현재 기본 정책에서는 그대로 실행하지 않고, 승인된 단일 작업자가 필요한 부분만 정리하거나 생략함. 별도로 작업자 상한을 높이도록 승인받고 예산·도구 조건을 만족할 때만 내장 스킬을 사용할 수 있음. 독립 검수와 필수 테스트 예비 예산은 남겨 둠.
+
+```csharp
+enum OptimizationMode { Skip, SingleOwner, ClaudeSimplify }
+
+async Task<bool> OptimizeIfWorthwhile(AgentRun run, AgentEnvironment env,
+    WorkflowPolicy policy) {
+    if (HasUnresolvedOptimizationIntent(run)) return false; // 재실행 금지, 상태 확인
+    if (OptimizationCompletedForImplementationDelta(run)) return true;
+
+    var diff = CollectDiffSnapshot(run);
+    if (!CheckWriteScope(diff, run.Brief.WritablePaths, run.Brief.NoTouchPaths))
+        return false;
+    if (!IsAuthorizedCodeCleanup(run.Brief, diff) ||
+        !HasConcreteCleanupOpportunity(diff) ||
+        !HasBudgetIncludingVerificationReserve(run, env))
+        return true; // 선택 절차이므로 생략 가능
+
+    var mode = CanUseClaudeSimplifyWithinLimits(run, env, policy, requiredWorkers: 4)
+        ? OptimizationMode.ClaudeSimplify
+        : CanUseSingleOwnerCleanup(run, env, policy)
+            ? OptimizationMode.SingleOwner : OptimizationMode.Skip;
+    if (mode == OptimizationMode.Skip) return true;
+
+    var intent = PersistOptimizationIntentOnce(run, diff, mode);
+    if (!intent.IsFresh) return false;
+    var result = await RunAuthorizedScopedCleanup(intent);
+    if (!result.IsSuccess || result.IsUncertain) return false;
+    if (!CheckWriteScope(CollectDiffSnapshot(run),
+        run.Brief.WritablePaths, run.Brief.NoTouchPaths))
+        return false;
+    SaveOptimizationReceipt(run, result);
+    return true; // 성공 여부는 다음 검증 단계에서 따로 확인
+}
+```
+
+`return true`는 선택적 정리가 끝났거나 필요 없어서 검증 단계로 이동해도 된다는 뜻. 기능 보존과 완료 조건을 통과했다는 뜻은 아님. 기록이 불확실하거나 범위를 벗어난 경우에는 중단하고 확인함. 이전 작업을 되돌리거나 다시 실행하지 않음.
+
+#### 필수 검증과 독립 검수
 
 ```csharp
 async Task<VerificationResult> VerifyAndReview(AgentRun run, AgentEnvironment env) {
@@ -315,16 +360,30 @@ decimal? CalculateRecordTotal(UsageRecord row) {
     return (decimal)row.InputTokens.Value + row.OutputTokens.Value;
 }
 
-void RunUsageAudit(AuditRequest request) {
+void RunUsageAudit(AuditRequest request, AgentEnvironment env) {
     try {
         var rows = NormalizeAndDeduplicate(ReadScopedUsageMetadata(request));
         var groups = AggregateComparableMetrics(rows);
         var charts = GenerateComparableCharts(groups);
-        ReportToUserChat(FormatUsageReport(groups, charts));
+        var diagnostics = request.IncludeSkillDoctor
+            ? ReadSkillDoctorOrUnknown(request, env) : null;
+        ReportToUserChat(FormatUsageReport(groups, charts, diagnostics));
         // 미측정은 null, 실제 0과 구분. 정책 자동 변경 금지.
     }
     catch (Exception error) {
         ReportAuditFailure(error);
+    }
+}
+
+SkillDiagnostics ReadSkillDoctorOrUnknown(AuditRequest request, AgentEnvironment env) {
+    if (!env.SupportsClaudeSkillDoctor || !CanReadRequestedSkillScope(request, env) ||
+        !CanReadWithoutNewModelCall(request, env))
+        return SkillDiagnostics.Unavailable;
+    try {
+        return ReadScopedSkillDoctorMetrics(request, env);
+    }
+    catch (Exception error) {
+        return SkillDiagnostics.Unmeasured(error);
     }
 }
 
@@ -341,12 +400,20 @@ bool HandleAnomaly(AgentRun run, AnomalyEvidence evidence) {
 
 nullable 타입 `long?`, `decimal?` 등을 사용하면 미측정과 실제 0을 구분할 수 있음. 사용량 보고는 요청받았을 때만 실행하고, 모델의 컨텍스트·캐시·계정 한도를 한 숫자로 합치지 않음. 이상 보고의 전송과 기록은 중복되지 않도록 분리함.
 
+#### 스킬 자체의 비용을 진단하는 `/skill-doctor`
+
+코드를 정리하는 `/simplify`와 달리 `/skill-doctor`는 스킬별 컨텍스트 비용과 사용 빈도를 보여주는 기능임. 현재 [Claude 공식 명령어 문서](https://code.claude.com/docs/en/commands) 기준으로 v2.1.252 이상과 기능 플래그 지원이 필요함. 내 환경에서 실제 사용 가능한지, 출력 형식은 어떤지, 토큰 절감 효과는 어느 정도인지 아직 실행해서 확인한 것은 아님.
+
+`audit-cli-usage`의 별도 읽기 전용 진단으로 연결하되, 사용자 요청으로 스킬 추가·변경 전후를 비교하거나 사용량을 점검할 때만 실행함. 매 작업마다 자동 호출하지 않음. 지원되지 않거나 측정하지 못한 수치는 0이 아니라 미측정으로 보고하고, 동일한 비교 기준의 데이터만 사용함. 채팅 보고서에는 스킬별 비용·사용 빈도, 측정 범위, 개선 후보와 근거를 담음. 낮은 활용도만으로 반드시 필요한 스킬을 없애지는 않음.
+
+스킬 최적화의 결과는 정책 개선 후보로 남기고 사용자가 승인한 경우에만 실제 스킬을 수정하고 재검증함. 다른 에이전트에서는 기존 사용량 분석을 유지하고 Claude 전용 명령어를 억지로 호출하지 않음. 내장 및 엔터프라이즈 스킬은 진단 대상에서 제외되고 원격 제어 세션에서는 사용할 수 없음. 새 모델 호출 없이 기존 진단 자료나 읽기 전용 결과만 사용함. [Claude 스킬 공식 문서](https://code.claude.com/docs/en/skills)도 함께 참고함.
+
 ### 11. Harness Manager — 상태 머신
 
 ```csharp
 async Task Run(UserRequest request, AgentEnvironment env, WorkflowPolicy policy) {
     if (request.IsUsageAudit) {
-        RunUsageAudit(request.AuditRequest);
+        RunUsageAudit(request.AuditRequest, env);
         return;
     }
 
@@ -400,6 +467,11 @@ async Task Run(UserRequest request, AgentEnvironment env, WorkflowPolicy policy)
                         break;
                     }
                     if (execution != ExecutionStatus.Completed) { PauseAndReport(run); return; }
+                    if (!await OptimizeIfWorthwhile(run, env, policy)) {
+                        SaveCheckpoint(run);
+                        PauseAndReport(run);
+                        return;
+                    }
                     run.Phase = Phase.Verification;
                     break;
 
@@ -532,5 +604,7 @@ async/await는 작업 결과가 도착하기를 비동기로 기다리는 구성
 3. 작업 배열에서 동일한 WritablePaths가 있는 두 작업은 병렬 배정하지 않도록 검사하기.
 4. 작업 ID와 AttemptId가 같은 결과를 두 번 받는 테스트를 만들고 한 번만 반영되도록 해 보기.
 5. Token 값이 null인 항목과 0인 항목을 각각 입력해서 보고 결과가 구분되는지 확인하기.
+6. 작업자 상한을 2명/4명으로 바꾸고 검증 예비 예산이나 실행 가능 여부도 달리 설정해서 `/simplify`, 단일 작업자 정리, 생략으로 분기되는지 확인하기.
+7. `/skill-doctor`를 사용할 수 있는 경우와 없는 경우를 모의 입력하고, 진단 결과는 출력만 되며 스킬이나 정책이 자동으로 바뀌지 않는지 확인하기.
 
 이 구조는 객체지향 언어로 절차를 설계한 것처럼 보였지만 결국 상태 머신과 책임 분리의 조합임. C#이 아닌 PowerShell, Python 등으로도 구현할 수 있음. 문서에서 전체 흐름을 이해하는 것과 실제 실행 환경에서 테스트를 거쳐 검증하는 일은 구분해서 공부할 필요가 있음.
