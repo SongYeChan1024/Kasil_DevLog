@@ -1,0 +1,894 @@
+// 에이전트 하네스 C# 의사코드 — 2027-01-01 설계 토론에서 복구한 원문 모음
+// 각 코드 블록은 독립적인 역사적 초안이며 중복 타입/미정의 함수가 있음.
+// 마지막 01:54 통합 응답의 전체 원문은 확인되지 않아 포함하지 않음.
+// 실제 컴파일·실행 코드가 아니며 이전 라우팅과 일부 안전장치는 이후 개정됨.
+
+// 2026-12-31 16:38 UTC, 복구한 코드 블록
+#region 0. 공통 상태 및 참조 구조
+
+enum BriefStatus
+{
+    Pending, Ready, IntentUnclear, ContextMissing,
+    PermissionRequired, Blocked, Cancelled
+}
+enum ModelRole { Claude, Astra, Sol, Lightweight, Script }
+enum ExecutionMode { Single, Parallel, Hybrid, Sequential }
+enum VerificationStatus { Pending, Passed, NeedsRevision, Blocked, Failed }
+enum CheckOutcome { NotRun, NotRequired, Passed, Failed }
+enum HandoffStatus { Pending, Ready, NeedsClarification, Blocked }
+enum PreserveMode { ExactQuote, Summary, Reference }
+enum Phase { Brief, Routing, Coordination, Execution, Verification, Handoff, Finished }
+
+record DocumentRef(string Id, string Path, string Revision, string ContentHash);
+
+class DesignIndex
+{
+    public string ProjectId, Branch, CurrentVersion;
+    public DocumentRef[] ActiveDocuments;
+}
+
+class TaskBrief
+{
+    public string Goal;
+    public TaskType TaskType;
+    public string[] RequiredContext, OptionalContext, ExcludedContext;
+    public string[] WritablePaths, NoTouchPaths;
+    public string[] Constraints, AcceptanceCriteria;
+    public bool IsComplex, IsHighRisk, IsContinuation, CanLowerEffort;
+    public bool RequiresIndependentReview, RequiresDocsSync;
+    public BriefStatus Status = BriefStatus.Pending;
+}
+
+#endregion
+
+#region 1. 문서 인덱스 및 현행 참조 검증
+
+ReferenceResult ResolveCurrentDocument(string id, Context context)
+{
+    var index = ReadDesignIndex();
+
+    if (index == null || !MatchesCurrentProjectAndBranch(index, context))
+        return ReferenceResult.ContextMismatch;
+
+    var document = index.ActiveDocuments.FirstOrDefault(x => x.Id == id);
+
+    if (document == null)
+        return ReferenceResult.NotFound;
+
+    if (!MatchesRevisionAndHash(document))
+        return ReferenceResult.StaleReference;
+
+    return ReferenceResult.Found(document);
+}
+
+#endregion
+
+#region 2. Task Brief
+
+TaskBrief BuildBrief(UserRequest request, Context context)
+{
+    // 현행 인덱스와 필요한 문서만 참조
+    return EvaluateBrief(AnalyzeRequest(request, context));
+}
+
+TaskBrief EvaluateBrief(TaskBrief brief)
+{
+    if (brief.Status is BriefStatus.Blocked or BriefStatus.Cancelled)
+        return brief;
+
+    if (NeedsPermission(brief))
+        brief.Status = BriefStatus.PermissionRequired;
+    else if (IsConfirmed(brief))
+        brief.Status = BriefStatus.Ready;
+    else if (HasRequiredContext(brief))
+        brief.Status = BriefStatus.IntentUnclear;
+    else
+        brief.Status = BriefStatus.ContextMissing;
+
+    return brief;
+}
+
+#endregion
+
+#region 3. Budget-Aware Router
+
+RoutingResult Route(TaskBrief brief, AgentEnvironment env)
+{
+    var preferred = brief.TaskType switch
+    {
+        TaskType.Coding or TaskType.Debugging or TaskType.Refactoring
+            => ModelRole.Claude,
+        TaskType.Planning or TaskType.SystemDesign
+            => ModelRole.Astra,
+        TaskType.Modeling or TaskType.Graphics or TaskType.Audio
+            => brief.IsComplex ? ModelRole.Astra : ModelRole.Sol,
+        TaskType.DocumentEdit
+            => brief.IsComplex || brief.IsHighRisk
+                ? ModelRole.Claude : ModelRole.Lightweight,
+        TaskType.Deterministic => ModelRole.Script,
+        _ => ModelRole.Sol
+    };
+
+    if (preferred != ModelRole.Script && brief.IsContinuation &&
+        env.CurrentAgentCanComplete(brief))
+        preferred = env.CurrentAgent;
+
+    var effort = preferred == ModelRole.Script
+        ? Effort.None
+        : brief.IsComplex || brief.IsHighRisk
+            ? Effort.High : Effort.Standard;
+
+    var check = env.CheckAvailability(preferred, effort, brief);
+
+    if (check.IsAvailable)
+        return RoutingResult.Success(new RoutingPlan(preferred, effort));
+
+    if (check.Reason == FailureReason.BudgetExceeded &&
+        effort == Effort.High && brief.CanLowerEffort &&
+        env.CanUse(preferred, Effort.Standard, brief))
+        return RoutingResult.Success(new RoutingPlan(preferred, Effort.Standard));
+
+    return FindAuthorizedAlternative(preferred, effort, brief, env);
+}
+
+#endregion
+
+#region 4. Coordinate Sessions
+
+ExecutionPlan CoordinateSessions(TaskBrief brief,
+    RoutingPlan primary, AgentEnvironment env)
+{
+    if (IsSingleTask(brief) || !IsWorthDelegating(brief))
+        return SingleAgentPlan(brief, primary);
+
+    var tasks = BuildTaskGraph(brief);
+
+    if (!ValidateDependencies(tasks) || !ValidateOwnership(tasks))
+        return SingleAgentPlan(brief, primary);
+
+    int workers = LimitByBudgetAndIndependence(
+        tasks, Math.Min(2, env.AuthorizedWorkerSlots), env);
+
+    if (workers <= 0)
+        return SingleAgentPlan(brief, primary);
+
+    var mode = CanRunAllIndependently(tasks)
+        ? ExecutionMode.Parallel
+        : HasIndependentTaskGroups(tasks)
+            ? ExecutionMode.Hybrid
+            : IsWorthSequentialDelegation(tasks)
+                ? ExecutionMode.Sequential : ExecutionMode.Single;
+
+    if (mode == ExecutionMode.Single)
+        return SingleAgentPlan(brief, primary);
+
+    var assignments = RouteTaskGraph(tasks, env);
+
+    if (!AllAssignmentsAuthorized(assignments) ||
+        !WithinTotalBudget(assignments, env))
+        return SingleAgentPlan(brief, primary);
+
+    return new ExecutionPlan(mode, assignments, workers);
+}
+
+#endregion
+
+#region 5. Review Diff & Verify Change
+
+async Task<VerificationResult> VerifyAndReview(AgentRun run, AgentEnvironment env)
+{
+    var brief = run.Brief;
+    var diff = CollectDiffSnapshot(run, env);
+    var scope = CheckWriteScope(diff, brief.WritablePaths, brief.NoTouchPaths);
+
+    if (!scope.Passed)
+        return VerificationResult.Blocked(scope.Findings);
+
+    var verify = await VerifyChange(brief, diff, env);
+    if (!verify.AllPassed)
+        return ClassifyVerificationFailure(verify);
+
+    if (RequiresReview(brief, diff))
+    {
+        var reviewer = SelectAuthorizedCrossReviewer(diff, brief, env);
+        if (reviewer == null)
+            return VerificationResult.Blocked("독립 리뷰어 배정 불가");
+
+        var review = await ReviewDiff(brief, diff, reviewer, env);
+        if (review.Status != VerificationStatus.Passed)
+            return VerificationResult.FromReview(review);
+    }
+
+    if (brief.RequiresDocsSync && !RequiredDocsVerified(brief, diff))
+        return VerificationResult.NeedsRevision("필수 문서 동기화 필요");
+
+    return VerificationResult.Passed();
+}
+
+#endregion
+
+#region 6. Session Handoff
+
+HandoffResult BuildHandoff(AgentRun run, MemoryPolicy policy)
+{
+    var handoff = new HandoffResult();
+
+    foreach (var item in CollectRelevantContext(run))
+    {
+        if (IsSuperseded(item))
+        {
+            handoff.AddHistoricalReference(item);
+            continue;
+        }
+
+        if (item.IsUncertain)
+        {
+            handoff.AddUncertainty(item);
+            if (item.AffectsNextAction)
+                handoff.AddClarificationQuestion(item);
+        }
+
+        if (item.IsMandatoryConstraint || item.UserCorrected ||
+            (item.UserConfirmed && item.AffectsNextAction))
+            handoff.Add(item, PreserveMode.ExactQuote);
+        else if (!item.IsUncertain &&
+            CalculateImportance(item, policy) >= policy.SummaryThreshold)
+            handoff.Add(item, PreserveMode.Summary);
+        else
+            handoff.Add(item, PreserveMode.Reference);
+    }
+
+    handoff.AddCompletedTasks(run);
+    handoff.AddVerificationEvidence(run);
+    handoff.AddPendingTasks(run);
+    handoff.AddNextAction(run);
+    handoff.Status = handoff.HasClarificationQuestions
+        ? HandoffStatus.NeedsClarification : HandoffStatus.Ready;
+
+    return handoff;
+}
+
+float CalculateImportance(ContextItem item, MemoryPolicy policy)
+{
+    return GoalRelevance(item)  * policy.GoalWeight +
+           UserEmphasis(item)   * policy.EmphasisWeight +
+           DecisionImpact(item) * policy.ImpactWeight +
+           PreventsRework(item) * policy.ReworkWeight;
+}
+
+#endregion
+
+#region 7. Audit CLI Usage
+
+class UsageRecord
+{
+    public string RunId, TaskId, Provider, Model;
+    public long? InputTokens, CachedInputTokens, OutputTokens, PeakContextTokens;
+    public double? DurationSeconds;
+    public int? SkillCalls, RetryCount, ReworkCount;
+}
+
+decimal? CalculateRecordTotal(UsageRecord record)
+{
+    if (record.InputTokens is null || record.OutputTokens is null)
+        return null;
+    return (decimal)record.InputTokens.Value + record.OutputTokens.Value;
+}
+
+void RunUsageAudit(AuditRequest request)
+{
+    var records = NormalizeAndDeduplicate(ReadScopedUsageMetadata(request));
+    var groups = CalculateMetrics(records);
+    var charts = GenerateComparableCharts(SelectComparableGroups(groups));
+    var findings = AnalyzeEfficiency(groups);
+    var proposals = SuggestPolicyChanges(findings);
+
+    var report = BuildUsageReport(groups, charts, findings, proposals, records);
+    // 고정 템플릿, 측정 누락 표시, 정책 변경 없음
+    ReportToUserChat(FormatUsageReport(report));
+}
+
+#endregion
+
+#region 8. Report CLI Anomaly - 신규 연결부
+
+enum AnomalyKind
+{
+    StaleReference, ConflictingInstructions,
+    RepeatedCheck, DuplicateInstructions, DuplicateDispatch
+}
+
+record AnomalyEvidence(
+    AnomalyKind Kind,
+    string SafeReference,
+    string EvidenceSummary,
+    bool IsConfirmed
+);
+
+AnomalyReport? ReportCliAnomaly(AgentRun run, AnomalyEvidence evidence)
+{
+    // 단순 의심만으로 문제를 확정하지 않음
+    if (!evidence.IsConfirmed)
+        return null;
+
+    // 같은 근거의 이상을 반복 보고하지 않음
+    if (WasAlreadyReported(run, evidence))
+        return null;
+
+    // 보고만 생성하고 지침이나 파일을 직접 삭제·수정하지 않음
+    return CreateSafeAnomalyReport(run, evidence);
+}
+
+void HandleAnomaly(AgentRun run, AnomalyEvidence evidence)
+{
+    PauseAffectedTask(run);
+    SaveCheckpoint(run);
+
+    var report = ReportCliAnomaly(run, evidence);
+    if (report != null)
+    {
+        // 로컬 사용자 보고. 외부 알림은 활성화·승인된 경우만.
+        ReportToUserChat(report);
+        PublishIfEnabledAndAuthorized(report);
+        SaveReportedEvidence(run, evidence);
+    }
+}
+
+#endregion
+
+#region 9. Harness Manager
+
+async Task Run(UserRequest request, AgentEnvironment env)
+{
+    if (request.IsUsageAudit)
+    {
+        RunUsageAudit(request.AuditRequest);
+        return;
+    }
+
+    var run = LoadOrCreateRun(request);
+    const int MaxFixAttempts = 2;
+
+    try
+    {
+        if (!ReconcileWorkspaceWhenResuming(run, env))
+        {
+            PauseAndReport(run);
+            return;
+        }
+
+        while (CanContinue(run))
+        {
+            SaveCheckpoint(run);
+
+            // 현행 지침 충돌, 진전 없는 반복, 참조 불일치 확인
+            var anomaly = DetectConfirmedAnomaly(run, env);
+            if (anomaly != null)
+            {
+                HandleAnomaly(run, anomaly);
+                if (!CanContinue(run)) return;
+            }
+
+            switch (run.Phase)
+            {
+                case Phase.Brief:
+                    run.Brief ??= BuildBrief(request, LoadMinimalContext());
+                    // InterviewMe / ContextEngineering / 승인 대기 분기
+                    if (!await HandleBriefState(run, env)) return;
+                    break;
+
+                case Phase.Routing:
+                    var routing = Route(run.Brief, env);
+                    if (!routing.IsSuccess)
+                    {
+                        MarkBlocked(run, routing.FailureReason);
+                        SaveHandoffIfNeeded(run);
+                        return;
+                    }
+                    run.Route = routing.Plan;
+                    run.Phase = Phase.Coordination;
+                    break;
+
+                case Phase.Coordination:
+                    run.ExecutionPlan = CoordinateSessions(run.Brief, run.Route, env);
+                    run.Phase = Phase.Execution;
+                    break;
+
+                case Phase.Execution:
+                    // 작업 시작 직전 참조 버전 재확인
+                    if (!ValidateCurrentReferences(run.Brief, env))
+                    {
+                        MarkContextMissing(run);
+                        run.Phase = Phase.Brief;
+                        break;
+                    }
+
+                    if (await ExecuteTasks(run, env) != ExecutionStatus.Completed)
+                    {
+                        SaveHandoffIfNeeded(run);
+                        return;
+                    }
+                    run.Phase = Phase.Verification;
+                    break;
+
+                case Phase.Verification:
+                    var result = await VerifyAndReview(run, env);
+                    SaveVerificationResult(run, result);
+
+                    if (result.Status == VerificationStatus.NeedsRevision &&
+                        run.FixAttemptCount < MaxFixAttempts)
+                    {
+                        run.FixAttemptCount++;
+                        RestrictBriefToRevisionDelta(run, result);
+                        run.Brief = EvaluateBrief(run.Brief);
+                        run.Route = null;
+                        run.ExecutionPlan = null;
+                        run.Phase = Phase.Brief;
+                        break;
+                    }
+
+                    if (result.Status != VerificationStatus.Passed)
+                    {
+                        MarkBlocked(run, result.Findings);
+                        SaveHandoffIfNeeded(run);
+                        return;
+                    }
+                    run.Phase = Phase.Handoff;
+                    break;
+
+                case Phase.Handoff:
+                    var handoff = BuildHandoff(run, LoadMemoryPolicy());
+                    SaveHandoff(run, handoff);
+
+                    if (handoff.Status == HandoffStatus.NeedsClarification)
+                    {
+                        SaveQuestionsAndWait(run, InterviewMe(handoff));
+                        return;
+                    }
+                    if (handoff.Status != HandoffStatus.Ready)
+                    {
+                        PauseAndReport(run);
+                        return;
+                    }
+                    run.Phase = Phase.Finished;
+                    break;
+
+                case Phase.Finished:
+                    MarkCompleted(run);
+                    SaveCheckpoint(run);
+                    ReportCompletionToUser(run);
+                    return;
+            }
+        }
+        PauseAndReport(run);
+    }
+    catch (Exception error)
+    {
+        MarkInterrupted(run, error);
+        SaveCheckpoint(run);
+    }
+}
+
+#endregion
+
+#region 10. 이벤트 기반 실행
+
+async Task<ExecutionStatus> ExecuteTasks(AgentRun run, AgentEnvironment env)
+{
+    while (HasPendingTasks(run) && CanContinue(run))
+    {
+        foreach (var task in GetReadyTasks(run.ExecutionPlan))
+        {
+            if (!HasFreeWorkerSlot(run) || !CanDispatch(task, env))
+                continue;
+
+            SaveDispatchIntent(run, task);
+            var dispatch = DispatchOrRecoverExisting(run, task);
+
+            if (dispatch.IsUncertain)
+                return ExecutionStatus.Paused;
+
+            SaveDispatchResult(run, task, dispatch);
+        }
+
+        if (!HasRunningTasks(run) && HasPendingTasks(run))
+            return ExecutionStatus.Blocked;
+
+        var taskEvent = await WaitForTaskEvent(run);
+        ApplyTaskEventOnce(run, taskEvent);
+        SaveCheckpoint(run);
+    }
+
+    return AllRequiredTasksSucceeded(run)
+        ? ExecutionStatus.Completed : ExecutionStatus.Paused;
+}
+
+#endregion
+
+
+// 2026-12-31 16:26 UTC, 복구한 코드 블록
+using System.Text;
+
+#region 1. 집계 데이터 구조
+
+record NumericMetric(
+    decimal? Sum,
+    decimal? Average,
+    decimal? Max,
+    int MeasuredCount,
+    int MissingCount)
+{
+    public int TotalCount => MeasuredCount + MissingCount;
+    public bool HasData => MeasuredCount > 0;
+    public bool IsPartial => HasData && MissingCount > 0;
+
+    public static NumericMetric Aggregate(IEnumerable<decimal?> values)
+    {
+        decimal sum = 0;
+        decimal? max = null;
+        int measured = 0;
+        int missing = 0;
+
+        foreach (var value in values)
+        {
+            if (value is null)
+            {
+                missing++;
+                continue;
+            }
+
+            measured++;
+            sum += value.Value;
+            if (max is null || value.Value > max.Value)
+                max = value.Value;
+        }
+
+        return measured == 0
+            ? new(null, null, null, 0, missing)
+            : new(sum, sum / measured, max, measured, missing);
+    }
+
+    public string FormatSum(string unit = "")
+    {
+        if (!HasData)
+            return "미측정";
+
+        var text = $"{Sum:N0}{unit}";
+        return IsPartial
+            ? $"{text} (측정 {MeasuredCount}/{TotalCount}건)"
+            : text;
+    }
+}
+
+record UsageGroupMetrics(
+    string Label,
+    int RecordCount,
+    NumericMetric InputTokens,
+    NumericMetric CachedInputTokens,
+    NumericMetric OutputTokens,
+    NumericMetric TotalTokens,
+    NumericMetric PeakContextTokens,
+    NumericMetric DurationSeconds,
+    NumericMetric SkillCalls,
+    NumericMetric RetryCount,
+    NumericMetric ReworkCount);
+
+record ComparisonBar(
+    string Label,
+    decimal Value,
+    decimal? SharePercent,
+    int MeasuredCount,
+    int TotalCount);
+
+#endregion
+
+#region 2. 레코드별 토큰 계산
+
+// InputTokens는 공급자별 규격을 정규화한 후의 값.
+// 캐시 입력과 신규 입력을 중복 합산하지 않는다.
+
+decimal? CalculateRecordTotal(UsageRecord record)
+{
+    if (record.InputTokens is null || record.OutputTokens is null)
+        return null;
+
+    return (decimal)record.InputTokens.Value + record.OutputTokens.Value;
+}
+
+UsageGroupMetrics CalculateGroup(string label, IEnumerable<UsageRecord> source)
+{
+    var records = source.ToList();
+
+    return new UsageGroupMetrics(
+        Label: label,
+        RecordCount: records.Count,
+        InputTokens: NumericMetric.Aggregate(records.Select(r => (decimal?)r.InputTokens)),
+        CachedInputTokens: NumericMetric.Aggregate(records.Select(r => (decimal?)r.CachedInputTokens)),
+        OutputTokens: NumericMetric.Aggregate(records.Select(r => (decimal?)r.OutputTokens)),
+        TotalTokens: NumericMetric.Aggregate(records.Select(CalculateRecordTotal)),
+        PeakContextTokens: NumericMetric.Aggregate(records.Select(r => (decimal?)r.PeakContextTokens)),
+        DurationSeconds: NumericMetric.Aggregate(records.Select(r => (decimal?)r.DurationSeconds)),
+        SkillCalls: NumericMetric.Aggregate(records.Select(r => (decimal?)r.SkillCalls)),
+        RetryCount: NumericMetric.Aggregate(records.Select(r => (decimal?)r.RetryCount)),
+        ReworkCount: NumericMetric.Aggregate(records.Select(r => (decimal?)r.ReworkCount)));
+}
+
+List<UsageGroupMetrics> CalculateMetrics(IEnumerable<UsageRecord> records)
+{
+    return records
+        .GroupBy(r => $"{r.Provider} / {r.Model}")
+        .Select(g => CalculateGroup(g.Key, g))
+        .ToList();
+}
+
+#endregion
+
+#region 3. 비교 차트 생성
+
+IReadOnlyList<ComparisonBar> GenerateComparableCharts(
+    IReadOnlyList<UsageGroupMetrics> comparableGroups, int topN = 3)
+{
+    var measured = comparableGroups
+        .Where(g => g.TotalTokens.HasData)
+        .OrderByDescending(g => g.TotalTokens.Sum)
+        .ToList();
+
+    // TOP 3가 아니라 비교 가능한 전체 측정 그룹을 분모로 사용
+    decimal total = measured.Sum(g => g.TotalTokens.Sum!.Value);
+
+    return measured.Take(topN).Select(g => new ComparisonBar(
+        Label: g.Label,
+        Value: g.TotalTokens.Sum!.Value,
+        SharePercent: total > 0
+            ? g.TotalTokens.Sum.Value / total * 100
+            : null,
+        MeasuredCount: g.TotalTokens.MeasuredCount,
+        TotalCount: g.RecordCount
+    )).ToList();
+}
+
+#endregion
+
+#region 4. 채팅용 도식화
+
+string FormatComparisonBars(IReadOnlyList<ComparisonBar> charts,
+    int barWidth = 20)
+{
+    if (charts.Count == 0)
+        return "토큰 측정 데이터 없음";
+
+    var sb = new StringBuilder();
+    decimal maxValue = charts.Max(c => c.Value);
+
+    sb.AppendLine("관측된 사용량 순위 (비용 순위 아님)");
+    sb.AppendLine("막대: 최댓값 대비 / 비율: 전체 측정 토큰 대비");
+
+    foreach (var item in charts)
+    {
+        int filled = maxValue > 0
+            ? (int)Math.Round(item.Value / maxValue * barWidth)
+            : 0;
+
+        if (item.Value > 0 && filled == 0)
+            filled = 1;
+
+        filled = Math.Clamp(filled, 0, barWidth);
+
+        var bar = new string('█', filled)
+            + new string('░', barWidth - filled);
+
+        var share = item.SharePercent.HasValue
+            ? $"{item.SharePercent.Value:F1}%"
+            : "계산 불가";
+
+        var coverage = item.MeasuredCount < item.TotalCount
+            ? $" [측정 {item.MeasuredCount}/{item.TotalCount}건]"
+            : "";
+
+        sb.AppendLine(
+            $"{item.Label} | {bar} | {item.Value:N0} tok ({share}){coverage}");
+    }
+
+    return sb.ToString();
+}
+
+#endregion
+
+#region 5. 감사 실행 및 보고
+
+void RunUsageAudit(AuditRequest request)
+{
+    var raw = ReadScopedUsageMetadata(request);
+    var records = NormalizeAndDeduplicate(raw);
+    var groups = CalculateMetrics(records);
+
+    // 단위나 공급자 규격이 비교 가능한 그룹만 함께 표시
+    var comparableGroups = SelectComparableGroups(groups);
+    var charts = GenerateComparableCharts(comparableGroups);
+
+    var findings = AnalyzeEfficiency(groups);
+    var proposals = SuggestPolicyChanges(findings);
+
+    var report = BuildUsageReport(
+        groups, charts, findings, proposals, records);
+
+    ReportToUserChat(FormatUsageReport(report));
+
+    // 라우팅 및 기억 관리 정책은 자동 수정하지 않음
+}
+
+#endregion
+
+
+// 2026-12-31 16:53 UTC, 복구한 코드 블록
+#region 1. 참조 정보 구조
+
+enum ReferencePriority
+{
+    Required, Conditional
+}
+
+record ContextReference(
+    string DocumentId,
+    string Revision,
+    string Section,
+    string Purpose,
+    string[] Emphasis,
+    ReferencePriority Priority,
+    string? LoadCondition
+);
+
+record TaskPacket(
+    string TaskId,
+    string Goal,
+    string BaseRevision,
+    ContextReference[] References,
+    string[] CriticalDecisions,
+    string[] ExcludedContext,
+    string[] WritablePaths,
+    string[] NoTouchPaths,
+    string[] AcceptanceCriteria
+);
+
+#endregion
+
+#region 2. 작업 패킷 생성
+
+TaskPacket BuildTaskPacket(TaskBrief brief, TaskUnit task, Agent worker)
+{
+    var refs = SelectReferencesForTask(brief, task);
+
+    return new TaskPacket(
+        TaskId: task.Id,
+        Goal: task.Goal,
+        BaseRevision: task.BaseRevision,
+        References: refs,
+        CriticalDecisions: SelectCriticalDecisions(brief, task),
+        ExcludedContext: SelectExcludedContext(brief, task),
+        WritablePaths: task.WritablePaths,
+        NoTouchPaths: task.NoTouchPaths,
+        AcceptanceCriteria: task.AcceptanceCriteria
+    );
+}
+
+#endregion
+
+#region 3. 작업자 컨텍스트 구성
+
+ContextResult LoadWorkerContext(TaskPacket packet, AgentEnvironment env)
+{
+    var context = new Context();
+    context.AddCriticalDecisions(packet.CriticalDecisions);
+
+    foreach (var reference in packet.References)
+    {
+        // 조건부 자료는 실제 필요할 때만 로드
+        if (reference.Priority == ReferencePriority.Conditional &&
+            !IsConditionMet(reference.LoadCondition, env))
+            continue;
+
+        var document = ResolveCurrentDocument(reference.DocumentId, env.Context);
+
+        if (!document.IsFound || document.Revision != reference.Revision)
+            return ContextResult.ContextMissing(reference.DocumentId);
+
+        // 전체 문서가 아니라 지정된 구간과 강조점만 사용
+        var section = ReadSection(document, reference.Section);
+
+        context.AddReference(
+            section,
+            purpose: reference.Purpose,
+            emphasis: reference.Emphasis);
+    }
+
+    return ContextResult.Ready(context);
+}
+
+#endregion
+
+
+// 2026-12-31 16:51 UTC, 복구한 코드 블록
+#region 1. 분업 비용 추정
+
+record DelegationEstimate(
+    long? ContextTokens,
+    long? HandoffTokens,
+    long? IntegrationTokens,
+    long? VerificationTokens,
+    double? EstimatedSeconds
+);
+
+bool IsWorthDelegating(TaskBrief brief, AgentEnvironment env)
+{
+    // 불필요한 분업부터 차단
+    if (!HasIndependentTasks(brief)) return false;
+    if (!HasAuthorizedWorkers(env)) return false;
+    if (!CanGuaranteeFileOwnership(brief)) return false;
+
+    var single = EstimateSingleAgentCost(brief, env);
+    var divided = EstimateDelegationCost(brief, env);
+
+    // 모델별 비용·할당량 추정은 별도 검증
+    if (!WithinDelegationBudget(divided, env)) return false;
+
+    // 근거가 부족하면 기본값은 단일 작업자
+    if (!HasComparableEvidence(single, divided)) return false;
+
+    return HasMeaningfulBenefit(single, divided);
+}
+
+#endregion
+
+#region 2. 작업 패킷 (Worker Brief)
+
+record TaskPacket(
+    string TaskId,
+    string Goal,
+    string BaseRevision,
+    DocumentRef[] RequiredReferences,
+    string[] CriticalDecisions,
+    string[] WritablePaths,
+    string[] NoTouchPaths,
+    string[] AcceptanceCriteria
+);
+
+TaskPacket BuildTaskPacket(TaskBrief brief, TaskUnit task, Agent worker)
+{
+    var refs = SelectReferencesForTask(brief, task);
+
+    // 작업자가 이미 같은 버전의 정보를 가지고 있으면
+    // 반복 전송하지 않고 참조 및 버전만 확인
+    return new TaskPacket(
+        task.Id,
+        task.Goal,
+        task.BaseRevision,
+        refs,
+        SelectCriticalDecisions(brief, task),
+        task.WritablePaths,
+        task.NoTouchPaths,
+        task.AcceptanceCriteria
+    );
+}
+
+#endregion
+
+#region 3. 작업자 결과 반환
+
+record WorkerResult(
+    string TaskId,
+    string Revision,
+    string[] ChangedPaths,
+    string[] VerificationEvidence,
+    string[] UnresolvedItems
+);
+
+void AcceptWorkerResult(WorkerResult result)
+{
+    // 이미 받은 결과는 다시 처리하지 않음
+    if (WasReceived(result.TaskId, result.Revision)) return;
+
+    SaveResultReference(result);
+    NotifyOnlyDependentTasks(result);
+}
+
+#endregion
